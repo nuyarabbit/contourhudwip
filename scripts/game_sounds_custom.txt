@@ -1,0 +1,19 @@
+// Yoinked from CosmosHUD (love your hud <3)
+
+"Chat.DisplayText"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"pitch"			"100"
+	"soundlevel"  	"SNDLVL_NORM"
+	"wave"			"ui/message.wav"
+}
+
+"HudChat.Message"
+{
+	"channel"		"CHAN_STREAM"
+	"volume"		"VOL_NORM"
+	"soundlevel"  	"SNDLVL_NONE"
+	"pitch"			"PITCH_NORM"
+	"wave"			"ui/message.wav"
+}

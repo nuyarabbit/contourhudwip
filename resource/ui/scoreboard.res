@@ -16,7 +16,7 @@
 		"tabPosition"				"0"
 		"medal_width"				"0" // Ignored
 		"medal_column_width" 		"0" // 22
-		"avatar_width"				"25"
+		"avatar_width"				"30"
 		"spacer"					"4"
 		"name_width"				"0" // Ignored
 		"nemesis_width"				"15"
@@ -30,7 +30,7 @@
 	{
 		"ControlName"		"EditablePanel"
 		"fieldName"		"BlueScoreBG"
-		"xpos"			"c-300"
+		"xpos"			"c-301"
 		"ypos"			"29"
 		"wide"			"300"
 		"tall"			"50"
@@ -38,7 +38,7 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"border"			"TFFatLineBorderBlueBG"
+		"border"			"TFFatLineBorderBlueBGOpaque"
 		"scaleImage"		"1"
 
 		if_mvm
@@ -91,6 +91,28 @@
 			"visible"		"0"
 		}
 	}
+	"BlueTeamImageShadow"
+	{
+		"ControlName"		"ImagePanel"
+		"fieldName"		"BlueTeamImageShadow"
+		"xpos"			"-2"
+		"ypos"			"-2"
+		"zpos"			"19"
+		"wide"			"60"
+		"tall"			"60"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/hud/team_blue_symbolic_shadow"
+		"scaleImage"		"1"
+
+		"pin_to_sibling"	"BlueTeamImage"
+
+		if_mvm
+		{
+			"visible"		"0"
+		}
+	}
+
 	"BlueLeaderAvatar"
 	{
 		"ControlName"		"CAvatarImagePanel"
@@ -123,7 +145,7 @@
 	{
 		"ControlName"		"EditablePanel"
 		"fieldName"		"RedScoreBG"
-		"xpos"			"c0"
+		"xpos"			"c1"
 		"ypos"			"29"
 		"wide"			"300"
 		"tall"			"50"
@@ -131,7 +153,7 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"border"			"TFFatLineBorderRedBG"
+		"border"			"TFFatLineBorderRedBGOpaque"
 		"scaleImage"		"1"
 
 		if_mvm
@@ -166,8 +188,7 @@
 	{
 		"ControlName"		"ImagePanel"
 		"fieldName"		"RedTeamImage"
-		"fieldName"		"BlueTeamImage"
-		"xpos"			"-235"
+		"xpos"			"-231"
 		"ypos"			"56"
 		"zpos"			"20"
 		"wide"			"58"
@@ -184,6 +205,28 @@
 			"visible"		"0"
 		}
 	}
+	"RedTeamImageShadow"
+	{
+		"ControlName"		"ImagePanel"
+		"fieldName"		"RedTeamImageShadow"
+		"xpos"			"-2"
+		"ypos"			"-2"
+		"zpos"			"19"
+		"wide"			"58"
+		"tall"			"58"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/hud/team_red_symbolic_shadow"
+		"scaleImage"		"1"
+
+		"pin_to_sibling"	"RedTeamImage"
+
+		if_mvm
+		{
+			"visible"		"0"
+		}
+	}
+
 	"RedLeaderAvatar"
 	{
 		"ControlName"		"CAvatarImagePanel"
@@ -216,16 +259,16 @@
 	{
 		"ControlName"		"EditablePanel"
 		"fieldName"		"MainBG"
-		"xpos"			"c-300"
-		"ypos"			"18"
+		"xpos"			"c-301"
+		"ypos"			"383"
 		"zpos"			"-1"
-		"wide"			"600"
-		"tall"			"448"
+		"wide"			"602"
+		"tall"			"80"
 		"autoResize"	"0"
 		"pinCorner"		"0"
-		"visible"		"0"
-		"enabled"		"0"
-		"border"		"TFThinLineBorder"
+		"visible"		"1"
+		"enabled"		"1"
+		"border"		"TFFatLineBorder"
 		
 		if_mvm
 		{
@@ -258,11 +301,11 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"BlueTeamScore"
-		"font"			"ScoreboardTeamScoreNew"
+		"font"			"HudFontGiantBold"
 		"labelText"		"%blueteamscore%"
 		"textAlignment"		"east"
-		"xpos"			"175"
-		"ypos"			"12" 
+		"xpos"			"-190"
+		"ypos"			"2"
 		"zpos"			"4"
 		"wide"			"100"
 		"tall"			"55"
@@ -270,6 +313,8 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
+
+		"pin_to_sibling"	"BlueScoreBG"
 		
 		if_mvm
 		{
@@ -280,19 +325,21 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"BlueTeamScoreDropshadow"
-		"font"			"ScoreboardTeamScoreNew"
-		"fgcolor"		"Black"
+		"font"			"HudFontGiantBold"
+		"fgcolor"		"TanDarker"
 		"labelText"		"%blueteamscore%"
 		"textAlignment"		"east"
-		"xpos"			"176"
-		"ypos"			"13" 
-		"zpos"			"4"
+		"xpos"			"-2"
+		"ypos"			"-2"
+		"zpos"			"3"
 		"wide"			"100"
 		"tall"			"55"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
+
+		"pin_to_sibling"	"BlueTeamScore"
 		
 		if_mvm
 		{
@@ -303,11 +350,11 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"BlueTeamPlayerCount"
-		"font"			"ScoreboardTeamCountNew"
+		"font"			"HudFontSmallShadow"
 		"labelText"		"%blueteamplayercount%"
-		"textAlignment"		"west"
-		"xpos"			"80"
-		"ypos"			"42"
+		"textAlignment"		"center"
+		"xpos"			"-66"
+		"ypos"			"-17"
 		"wide"			"160"
 		"tall"			"15"
 		"autoResize"		"0"
@@ -315,6 +362,8 @@
 		"visible"		"1"
 		"enabled"		"1"
 		
+		"pin_to_sibling"	"BlueScoreBG"
+
 		if_mvm
 		{
 			"visible"		"0"
@@ -346,11 +395,11 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"RedTeamScore"
-		"font"			"ScoreboardTeamScoreNew"
+		"font"			"HudFontGiantBold"
 		"labelText"		"%redteamscore%"
 		"textAlignment"		"west"
-		"xpos"			"368"
-		"ypos"			"12" 
+		"xpos"			"-12"
+		"ypos"			"2"
 		"zpos"			"4"
 		"wide"			"100"
 		"tall"			"55"
@@ -359,6 +408,8 @@
 		"visible"		"1"
 		"enabled"		"1"
 		
+		"pin_to_sibling"	"RedScoreBG"
+
 		if_mvm
 		{
 			"visible"		"0"
@@ -368,19 +419,21 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"RedTeamScoreDropshadow"
-		"font"			"ScoreboardTeamScoreNew"
-		"fgcolor"		"Black"
+		"font"			"HudFontGiantBold"
+		"fgcolor"		"TanDarker"
 		"labelText"		"%redteamscore%"
 		"textAlignment"		"west"
-		"xpos"			"369"
-		"ypos"			"13"
-		"zpos"			"4"
+		"xpos"			"-2"
+		"ypos"			"-2"
+		"zpos"			"3"
 		"wide"			"100"
 		"tall"			"55"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
+
+		"pin_to_sibling"	"RedTeamScore"
 		
 		if_mvm
 		{
@@ -391,17 +444,19 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"RedTeamPlayerCount"
-		"font"			"ScoreboardTeamCountNew"
+		"font"			"HudFontSmallShadow"
 		"labelText"		"%redteamplayercount%"
-		"textAlignment"		"east"
-		"xpos"			"401"
-		"ypos"			"42"
+		"textAlignment"		"center"
+		"xpos"			"-66"
+		"ypos"			"-17"
 		"wide"			"160"
 		"tall"			"15"
 		"autoResize"		"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
+
+		"pin_to_sibling"	"RedScoreBG"
 		
 		if_mvm
 		{
@@ -412,19 +467,20 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"ServerLabel"
-		"font"			"ScoreboardVerySmall"
+		"font"			"ScoreboardSmall"
 		"labelText"		"%server%"
-		"textAlignment"		"west"
-		"xpos"			"11"
-		"xpos_hidef"	"31"
-		"ypos"			"60"
-		"ypos_lodef"	"62"
-		"wide"			"300"
-		"tall"			"20"
+		"textAlignment"		"east"
+		"xpos"			"-94"
+		"ypos"			"-286"
+		"zpos"			"2"
+		"wide"			"200"
+		"tall"			"10"
 		"autoResize"	"0"
 		"pinCorner"		"0"
-		"visible"		"0"
+		"visible"		"1"
 		"enabled"		"1"
+
+		"pin_to_sibling"	"RedMainBG"
 		
 		if_mvm
 		{
@@ -564,7 +620,7 @@
 		"autoresize"	"3"
 		"linespacing"	"18"
 		"linegap"		"5"
-		"fgcolor"		"blue"
+		"fgcolor"		"HUDBlueTeam"
 		//"show_columns"	"1"
 
 		"pin_to_sibling"	"BlueMainBG"
@@ -579,9 +635,9 @@
 		"ControlName"	"SectionedListPanel"
 		"fieldName"		"RedPlayerList"
 		"xpos"			"-5"
-		"ypos"			"-3"
+		"ypos"			"-2"
 		"zpos"			"20"
-		"wide"			"290"
+		"wide"			"291"
 		"tall"			"280"
 		"pinCorner"		"0"
 		"visible"		"1"
@@ -589,9 +645,9 @@
 		"tabPosition"	"0"
 		"autoresize"	"3"
 		"linespacing"	"18"
-		"linegap"		"5"
-		"fgcolor"		"red"
-		//"show_columns"	"1"
+		"linegap"		"0"
+		"fgcolor"		"HUDRedTeam"
+		// "show_columns"	"1"
 
 		"pin_to_sibling"	"RedMainBG"
 
@@ -660,28 +716,6 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		
-		if_mvm
-		{
-			"visible"		"0"
-		}
-	}							
-	"ShadedBar"
-	{
-		"ControlName"		"ImagePanel"
-		"fieldName"		"ShadedBar"
-		"xpos"			"4"
-		"ypos"			"372"
-		"zpos"			"-2"
-		"wide"			"633"
-		"tall"			"72"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"0"
-		"enabled"		"0"
-		"tabPosition"	"0"	
-		"fillcolor"		"0 0 0 153"
-		"PaintBackgroundType"	"0"
 		
 		if_mvm
 		{
@@ -856,26 +890,6 @@
 			}
 		}
 	}
-	"PlayerNameBG"
-	{
-		"ControlName"		"EditablePanel"
-		"fieldName"		"PlayerNameBG"
-		"xpos"			"c-300"
-		"ypos"			"383"
-		"zpos"			"-1"
-		"wide"			"600"
-		"tall"			"80"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"border"		"TFFatLineBorder"
-		
-		if_mvm
-		{
-			"visible"		"1"
-		}
-	}
 	"PlayerNameLabel"
 	{
 		"ControlName"		"CExLabel"
@@ -899,33 +913,11 @@
 			"wide"			"175"
 		}
 	}
-	"ServerLabelNew"
-	{
-		"ControlName"		"CExLabel"
-		"fieldName"		"ServerLabelNew"
-		"font"			"ScoreboardVerySmall"
-		"labelText"		"%server%"
-		"textAlignment"		"east"
-		"xpos"			"315"
-		"ypos"			"375"
-		"zpos"			"3"
-		"wide"			"265"
-		"tall"			"12"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		
-		if_mvm
-		{
-			"visible"		"0"
-		}
-	}
 	"MapName"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"mapname"
-		"font"			"HudFontMediumSmallSecondary"
+		"font"			"HudFontMediumSmallBold"
 		"labelText"		"%mapname%"
 		"textAlignment"	"east"
  		"xpos"			"453"
@@ -963,6 +955,30 @@
 
 		"pin_to_sibling"	"PlayerNameLabel"
 		
+		if_mvm
+		{
+			"visible"		"1"
+		}
+	}
+	"HorizontalLineShadow"
+	{
+		"ControlName"		"ImagePanel"
+		"fieldName"		"HorizontalLineShadow"
+		"xpos"			"-1"
+		"ypos"			"-1"
+		"zpos"			"2"
+		"wide"			"582"
+		"tall"			"2"
+		"autoResize"	"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"	"0"
+		"fillcolor"		"TanDarker"
+		"PaintBackgroundType"	"0"
+
+		"pin_to_sibling"	"HorizontalLine"
+
 		if_mvm
 		{
 			"visible"		"1"

@@ -560,8 +560,8 @@
 		"wide"	 "640"
 		"tall"	 "480"
 		"zpos" 	"2"
-		"xpos"			"-12"
-		"ypos"			"r116"
+		"xpos"			"143"
+		"ypos"			"r112"
 		
 		"TextFont"				"Default"
 		"ItemFont"				"Default"

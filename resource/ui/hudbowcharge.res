@@ -32,10 +32,10 @@
 		"tall"			"18"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"				"../hud/color_panel_brown"
+		"image"				"replay/thumbnails/hud/color_panel_brown"
 		"scaleImage"	"1"
-		"teambg_2"			"../hud/color_panel_red"
-		"teambg_3"			"../hud/color_panel_blu"
+		"teambg_2"			"replay/thumbnails/hud/color_panel_red"
+		"teambg_3"			"replay/thumbnails/hud/color_panel_blue"
 
 		"src_corner_height"		"23"				// pixels inside the image
 		"src_corner_width"		"23"

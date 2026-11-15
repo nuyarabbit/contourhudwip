@@ -21,7 +21,7 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"ChargeLabel"
-		"xpos"					"10"
+		"xpos"					"12"
 		"ypos"					"25"
 		"zpos"					"1"
 		"wide"					"49"
@@ -43,10 +43,10 @@
 		"ControlName"			"ContinuousProgressBar"
 		"fieldName"				"ChargeMeter"
 		"font"					"Default"
-		"xpos"					"10"
+		"xpos"					"12"
 		"ypos"					"17"
 		"zpos"					"1"
-		"wide"					"49"
+		"wide"					"50"
 		"tall"					"8"
 		"autoResize"			"0"
 		"pinCorner"				"0"
@@ -55,8 +55,8 @@
 		"textAlignment"			"Left"
 		"dulltext"				"0"
 		"brighttext"			"0"
-		"bgcolor_override"		"TransparentBlack"
-	}				
+		"bgcolor_override"		"TanDarkerTransparent"
+	}
 		
 	"PipesPresentPanel"
 	{

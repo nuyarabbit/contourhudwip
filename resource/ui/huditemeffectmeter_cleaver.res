@@ -5,6 +5,7 @@
 	HudItemEffectMeter
 	{
 		"xpos"			"r153"
+		"ypos"			"r67"
 	}
 	
 	"ItemEffectMeterBG"

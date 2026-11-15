@@ -68,7 +68,7 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"FreezePanelBase"
-		"xpos"			"r550"
+		"xpos"			"r555"
 		"ypos"			"200"
 		"wide"			"267"		
 		"tall"			"200"		
@@ -98,11 +98,11 @@
 			"teambg_3"		"replay/thumbnails/hud/color_panel_red"
 			"proportionaltoparent"	"1"
 
-			"src_corner_height"		"40"				// pixels inside the image
-			"src_corner_width"		"40"
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
 
-			"draw_corner_width"		"10"				// screen size of the corners ( and sides ), proportional
-			"draw_corner_height" 	"10"
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
 		}
 
 		"FreezePanelDivider"
@@ -213,9 +213,9 @@
 				"tall"			"30"
 				"visible"		"1"
 				"enabled"		"1"
-				"image"			"../hud/color_panel_brown"
-				"scaleImage"		"1"	
-				
+				"image"			"replay/thumbnails/hud/color_panel_brown"
+				"scaleImage"		"1"
+
 				"src_corner_height"		"23"				// pixels inside the image
 				"src_corner_width"		"23"
 
@@ -295,14 +295,14 @@
 			"tall"			"38"
 			"visible"		"1"
 			"enabled"		"1"
-			"image"			"../hud/color_panel_brown"
+			"image"			"replay/thumbnails/hud/color_panel_brown"
 			"scaleImage"		"1"
 
-			"src_corner_height"		"40"				// pixels inside the image
-			"src_corner_width"		"40"
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
 
-			"draw_corner_width"		"10"				// screen size of the corners ( and sides ), proportional
-			"draw_corner_height" 	"10"
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
 		}
 		"ScreenshotIcon"
 		{

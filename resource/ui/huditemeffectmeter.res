@@ -9,7 +9,7 @@
 		"ypos"			"r67"
 		"wide"			"100"
 		"tall"			"96"
-		"MeterFG"		"White"
+		"MeterFG"		"TanLight"
 		"MeterBG"		"TanDarkerTransparent"
 	}
 	
