@@ -619,7 +619,7 @@
 		"tabPosition"	"0"
 		"autoresize"	"3"
 		"linespacing"	"18"
-		"linegap"		"5"
+		"linegap"		"0"
 		"fgcolor"		"HUDBlueTeam"
 		//"show_columns"	"1"
 
