@@ -8,12 +8,11 @@
 		"xpos"			"16"
 		"ypos"			"10"
 		"zpos"			"100"
+		"ypos_minmode"	"25"
 		"wide"			"f0"
 		"tall"			"480"
 		"MeterFG"		"White"
 		"MeterBG"		"Gray"
-
-		"xpos_minmode"			"7"
 	}
 
 	"ItemEffectMeterBG"
@@ -92,8 +91,10 @@
 		"xpos"					"-44"
 		"ypos"					"-40"
 		"zpos"					"2"
+		"ypos_minmode"			"-42"
 		"wide"					"44"
 		"tall"					"24"
+		"tall_minmode"			"28"
 		"pinCorner"				"2"
 		"visible"				"1"
 		"enabled"				"1"
@@ -104,6 +105,7 @@
 		"brighttext"			"0"
 		"fgcolor"				"TanLight"
 		"font"					"HudFontMediumSmall"
+		"font_minmode"			"HudFontMedium"
 
 		"pin_to_sibling"		"ItemEffectMeterBG"
 	}
@@ -117,6 +119,7 @@
 		"zpos"					"2"
 		"wide"					"44"
 		"tall"					"24"
+		"tall_minmode"			"28"
 		"pinCorner"				"2"
 		"visible"				"1"
 		"enabled"				"1"
@@ -127,6 +130,7 @@
 		"brighttext"			"0"
 		"fgcolor"				"TanDarker"
 		"font"					"HudFontMediumSmall"
+		"font_minmode"			"HudFontMedium"
 
 		"pin_to_sibling"		"ItemEffectMeterCount"
 	}
@@ -143,6 +147,7 @@
 		"autoResize"			"1"
 		"pinCorner"				"2"
 		"visible"				"1"
+		"visible_minmode"		"0"
 		"enabled"				"1"
 		"tabPosition"			"0"
 		"labelText"				"#TF_KillStreak"

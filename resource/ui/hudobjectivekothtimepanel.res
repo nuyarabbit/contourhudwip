@@ -2,7 +2,7 @@
 {	
 	"HudKothTimeStatus"
 	{
-                tall                    "100"
+		"xpos_minmode"	"c-111"
 
 		if_match
 		{
@@ -35,11 +35,11 @@
 			"fieldName"		"TimePanelValue"
 			"font"			"HudFontMediumSmallShadow"
 			"fgcolor"		"TanLight"
-			"xpos"			"45"
+			"xpos"			"44"
 			"ypos"			"8"
 			"zpos"			"3"
 			"wide"			"47"
-			"tall"			"31"
+			"tall"			"32"
 			"visible"		"1"
 			"enabled"		"1"
 			"textAlignment"		"center"
@@ -74,11 +74,11 @@
 			"fieldName"		"TimePanelValue"
 			"font"			"HudFontMediumSmallShadow"
 			"fgcolor"		"TanLight"
-			"xpos"			"45"
+			"xpos"			"44"
 			"ypos"			"8"
 			"zpos"			"3"
 			"wide"			"47"
-			"tall"			"31"
+			"tall"			"32"
 			"visible"		"1"
 			"enabled"		"1"
 			"textAlignment"		"center"

@@ -5,8 +5,8 @@
 		"fieldName"		"HudItemEffectMeter"
 		"visible"		"1"
 		"enabled"		"1"
-		"xpos"			"r104"
-		"ypos"			"r116"
+		"xpos"			"r253"
+		"ypos"			"r112"
 		"wide"			"100"
 		"tall"			"100"
 		"MeterFG"		"White"
@@ -36,7 +36,7 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"ItemEffectMeterLabel"
-		"xpos"					"26"
+		"xpos"					"20"
 		"ypos"					"40"
 		"zpos"					"2"
 		"wide"					"41"
@@ -110,7 +110,7 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"ItemEffectMeterCount"
-		"xpos"					"26"
+		"xpos"					"20"
 		"ypos"					"22"
 		"zpos"					"2"
 		"wide"					"40"

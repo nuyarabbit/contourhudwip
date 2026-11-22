@@ -110,9 +110,9 @@
 	{
 		"ControlName"		"EditablePanel"
 		"fieldName"		"SpectatorGUIHealth"
-		"xpos"			"1"
+		"xpos"			"4"
 		"ypos"			"2"
-		"wide"			"36"
+		"wide"			"38"
 		"tall"			"32"
 		"visible"		"0"
 		"enabled"		"0"	
@@ -121,20 +121,6 @@
 		"TFFont"		"HudFontSmall"
 		"HealthDeathWarningColor"	"HUDDeathWarning"
 		"TextColor"		"HudOffWhite"
-	}	
-	
-	"TargetIDDivider"
-	{
-		"ControlName"		"EditablePanel"
-		"fieldName"		"TargetIDDivider"
-		"xpos"			"40"
-		"ypos"			"2"
-		"zpos"			"10"
-		"wide"			"2"
-		"tall"			"31"
-		"visible"		"1"
-		"enabled"		"1"
-		"bgcolor_override"	"TanLight"
 	}
 
 	"AmmoIcon"

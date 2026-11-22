@@ -33,37 +33,6 @@
 		"teambg_3"		"replay/thumbnails/hud/meter_misc1_alt_blue"
 	}
 
-	"ItemEffectMeterIcon"
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"ItemEffectMeterIcon"
-		"xpos"			"6"
-		"ypos"			"11"
-		"zpos"			"2"
-		"wide"			"20"
-		"tall"			"20"
-		"visible"		"1"
-		"enabled"		"1"
-		"image"			"replay/thumbnails/hud/glyph_atom"
-		"scaleImage"	"1"
-	}
-	"ItemEffectMeterIconFill"
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"ItemEffectMeterIconFill"
-		"xpos"			"-1"
-		"ypos"			"-1"
-		"zpos"			"1"
-		"wide"			"20"
-		"tall"			"20"
-		"visible"		"1"
-		"enabled"		"1"
-		"image"			"replay/thumbnails/hud/glyph_fill"
-		"scaleImage"	"1"
-
-		"pin_to_sibling"	"ItemEffectMeterIcon"
-	}
-
 	"ItemEffectMeterLabel"
 	{
 		"ControlName"			"CExLabel"

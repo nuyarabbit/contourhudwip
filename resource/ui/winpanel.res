@@ -351,10 +351,10 @@
 	{
 		"ControlName"		"EditablePanel"
 		"fieldName"		"ShadedBar"
-		"xpos"			"10"
+		"xpos"			"9"
 		"ypos"			"115"
 		"zpos"			"-2"
-		"wide"			"280"
+		"wide"			"281"
 		"tall"			"125"
 		"autoResize"	"0"
 		"pinCorner"		"0"

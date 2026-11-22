@@ -62,17 +62,13 @@
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"PlayerStatusClassImageBG"
-
         "xpos"          "4"
         "ypos"          "r88"
         "zpos"          "1"
-
         "wide"          "0"
         "tall"          "0"
-
         "visible"       "0"
         "enabled"       "0"
-
         "image"         "replay/thumbnails/mvm/health_blue_alt"
         "scaleImage"    "1"
         "teambg_2"      "replay/thumbnails/mvm/health_red_alt"
@@ -83,17 +79,13 @@
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"classmodelpanelBG"
-
         "xpos"          "4"
         "ypos"          "r88"
         "zpos"          "1"
-
         "wide"          "0"
         "tall"          "0"
-
         "visible"       "0"
         "enabled"       "0"
-
         "image"         "replay/thumbnails/mvm/health_blue_alt"
         "scaleImage"    "1"
         "teambg_2"      "replay/thumbnails/mvm/health_red_alt"
@@ -109,7 +101,7 @@
         "ypos"          "r175"
         "zpos"          "0"
 
-		"xpos_minmode"			"0"
+		"ypos_minmode"			"r190"
 
         "wide"          "125"
         "tall"          "175"
@@ -282,8 +274,8 @@
 			"src_corner_height"		"23"				// pixels inside the image
 			"src_corner_width"		"23"
 
-			"draw_corner_width"		"10"				// screen size of the corners ( and sides ), proportional
-			"draw_corner_height" 	"10"
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
 		}
 
 		"CarryingLabel"

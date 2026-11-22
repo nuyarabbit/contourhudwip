@@ -36,7 +36,7 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"ItemEffectMeterLabel"
-		"xpos"					"26"
+		"xpos"					"22"
 		"ypos"					"40"
 		"zpos"					"2"
 		"wide"					"41"
@@ -110,7 +110,7 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"ItemEffectMeterCount"
-		"xpos"					"26"
+		"xpos"					"22"
 		"ypos"					"22"
 		"zpos"					"2"
 		"wide"					"40"

@@ -1,6 +1,6 @@
 "UnlitGeneric"
 {
-	"$basetexture"	"vgui/replay/thumbnails/hud/glyph_kills_head"
+	"$basetexture"	"vgui/replay/thumbnails/hud/glyph_kills"
 	"$color"		"{50 47 46}"
 	"$translucent" "1"
 	"$ignorez" "1"

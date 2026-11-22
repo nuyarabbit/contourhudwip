@@ -68,7 +68,7 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"FreezePanelBase"
-		"xpos"			"r555"
+		"xpos"			"r557"
 		"ypos"			"200"
 		"wide"			"267"		
 		"tall"			"200"		
@@ -105,20 +105,6 @@
 			"draw_corner_height" 	"6"
 		}
 
-		"FreezePanelDivider"
-		{
-			"ControlName"		"EditablePanel"
-			"fieldName"		"FreezePanelDivider"
-			"xpos"			"47"
-			"ypos"			"162"
-			"zpos"			"10"
-			"wide"			"2"
-			"tall"			"30"
-			"visible"		"1"
-			"enabled"		"1"
-			"bgcolor_override"	"TanLight"
-		}
-
 		"FreezeLabel"
 		{	
 			"ControlName"		"Label"
@@ -146,7 +132,7 @@
 			"xpos"			"8"
 			"ypos"			"160"
 			"zpos"			"1"
-			"wide"			"42"
+			"wide"			"46"
 			"tall"			"32"
 			"visible"		"1"
 			"enabled"		"1"	

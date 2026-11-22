@@ -132,15 +132,16 @@ event HudLowAmmoPulseStop
 //Health Bonus Pulse
 event HudHealthBonusPulse
 {
-	Animate	PlayerStatusHealthBonusImage 	Alpha		"0"		Linear 0.0 0.2
-	Animate	PlayerStatusHealthBonusImage 	Alpha		"0"			Linear 0.2 0.4
+	Animate	PlayerStatusHealthBonusImage 			Alpha		"0"					Linear 0.0 0.2
+	Animate	PlayerStatusHealthBonusImage 			Alpha		"0"					Linear 0.2 0.4
 
-	Animate	NewPlayerStatusClassImageBGHigh 	Alpha		"255"		Linear 0.0 0.2
-	Animate	NewPlayerStatusClassImageBGHigh 	Alpha		"0"			Linear 0.2 0.4
+	Animate	NewPlayerStatusClassImageBGHigh 		Alpha		"255"				Linear 0.0 0.2
+	Animate	NewPlayerStatusClassImageBGHigh 		Alpha		"0"					Linear 0.2 0.4
+	Animate  PlayerStatusHealthValue				FgColor		"TanLight"			Linear 0.0 0.0
 
-	Animate  PlayerStatusHealthValue			FgColor		"TanLight"			Linear 0.0 0.0
-
-	Animate  PlayerStatusHealthValueTargetID			FgColor		"TanLight"			Linear 0.0 0.0
+	Animate  PlayerStatusHealthValueTargetID		FgColor		"TanLight"			Linear 0.0 0.0
+	Animate  TargetIDHighHealthImage				Alpha		"255"				Linear 0.0 0.2
+	Animate  TargetIDHighHealthImage				Alpha		"0"					Linear 0.2 0.4
 
 	RunEvent HudHealthBonusPulseLoop	0.4
 }
@@ -156,10 +157,10 @@ event HudHealthBonusPulseStop
 	StopEvent HudHealthBonusPulse 0.0
 	StopEvent HudHealthBonusPulseLoop 0.0
 
-	Animate	NewPlayerStatusClassImageBGHigh 	Alpha		"0"			Linear 0.0 0.0
-
-	Animate  PlayerStatusHealthValue						FgColor		"TanLight"	Linear 0.0 0.0
-	Animate  PlayerStatusHealthValueTargetID			FgColor			"TanLight"			Linear 0.0 0.0
+	Animate	NewPlayerStatusClassImageBGHigh 		Alpha		"0"					Linear 0.0 0.0
+	Animate  PlayerStatusHealthValue				FgColor		"TanLight"			Linear 0.0 0.0
+	Animate  PlayerStatusHealthValueTargetID		FgColor		"TanLight"			Linear 0.0 0.0
+	Animate  TargetIDHighHealthImage				Alpha		"0"					Linear 0.0 0.0
 }
 
 //===========================================
@@ -170,14 +171,15 @@ event HudHealthDyingPulse
 	Animate	PlayerStatusHealthBonusImage 	Alpha		"0"			Linear 0.0 0.075
 	Animate	PlayerStatusHealthBonusImage 	Alpha		"0"			Linear 0.125 0.075
 
-	Animate	NewPlayerStatusClassImageBGLow 	Alpha		"255"		Linear 0.0 0.075
-	Animate	NewPlayerStatusClassImageBGLow 	Alpha		"0"			Linear 0.125 0.075
+	Animate	NewPlayerStatusClassImageBGLow 			Alpha		"255"				Linear 0.0 0.075
+	Animate	NewPlayerStatusClassImageBGLow 			Alpha		"0"					Linear 0.125 0.075
+	Animate  PlayerStatusHealthValue				FgColor		"255 0 0 255"		Linear 0.0 0.075
+	Animate  PlayerStatusHealthValue				FgColor		"TanLight"			Linear 0.125 0.075
 
-	Animate  PlayerStatusHealthValue						FgColor		"255 0 0 255"			Linear 0.0 0.075
-	Animate  PlayerStatusHealthValue						FgColor		"TanLight"			Linear 0.125 0.075
-
-	Animate  PlayerStatusHealthValueTargetID						FgColor		"255 0 0 255"			Linear 0.0 0.075
-	Animate  PlayerStatusHealthValueTargetID						FgColor		"TanLight"			Linear 0.125 0.075
+	Animate  PlayerStatusHealthValueTargetID		FgColor		"255 0 0 255"		Linear 0.0 0.075
+	Animate  PlayerStatusHealthValueTargetID		FgColor		"TanLight"			Linear 0.125 0.075
+	Animate  TargetIDLowHealthImage					Alpha		"255"				Linear 0.0 0.075
+	Animate  TargetIDLowHealthImage					Alpha		"0"					Linear 0.125 0.075
 
 	RunEvent HudHealthDyingPulseLoop	0.25
 }
@@ -193,10 +195,10 @@ event HudHealthDyingPulseStop
 	StopEvent HudHealthDyingPulse 0.0
 	StopEvent HudHealthDyingPulseLoop 0.0
 
-	Animate	NewPlayerStatusClassImageBGLow 	Alpha		"0"			Linear 0.0 0.0
-
-	Animate  PlayerStatusHealthValue						FgColor		"TanLight"			Linear 0.0 0.0
-	Animate  PlayerStatusHealthValueTargetID				FgColor		"TanLight"			Linear 0.0 0.0
+	Animate	NewPlayerStatusClassImageBGLow 			Alpha		"0"					Linear 0.0 0.0
+	Animate  PlayerStatusHealthValue				FgColor		"TanLight"			Linear 0.0 0.0
+	Animate  PlayerStatusHealthValueTargetID		FgColor		"TanLight"			Linear 0.0 0.0
+	Animate  TargetIDLowHealthImage					Alpha		"0"					Linear 0.0 0.0
 }
 
 //===========================================

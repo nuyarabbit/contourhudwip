@@ -13,6 +13,7 @@
 		"enabled"		"1"
 		"scaleImage"	"1"
 	}
+
 	"PlayerStatusHealthImageBG"
 	{
 		"ControlName"	"ImagePanel"
@@ -27,11 +28,43 @@
 		"image"			"replay/thumbnails/health_small_inner"
 		"scaleImage"	"1"
 	}
+
+	"TargetIDLowHealthImage"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"TargetIDLowHealthImage"
+		"xpos"			"-7"
+		"ypos"			"-9"
+		"zpos"			"3"
+		"wide"			"50"
+		"tall"			"50"
+		"visible"		"1"
+		"enabled"		"1"
+		"alpha"			"0"
+		"image"			"replay/thumbnails/hud/targetid_low"
+		"scaleImage"	"1"
+	}
+	"TargetIDHighHealthImage"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"TargetIDHighHealthImage"
+		"xpos"			"-7"
+		"ypos"			"-9"
+		"zpos"			"3"
+		"wide"			"50"
+		"tall"			"50"
+		"visible"		"1"
+		"enabled"		"1"
+		"alpha"			"0"
+		"image"			"replay/thumbnails/hud/targetid_over"
+		"scaleImage"	"1"
+	}
+
 	"BuildingStatusHealthImageBG"
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"BuildingStatusHealthImageBG"
-		"xpos"			"6"
+		"xpos"			"4"
 		"ypos"			"2"
 		"zpos"			"2"
 		"wide"			"28"
@@ -59,7 +92,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PlayerStatusHealthValueTargetID"
-		"xpos"			"0"
+		"xpos"			"-2"
 		"ypos"			"7"
 		"zpos"			"6"
 		"wide"			"40"

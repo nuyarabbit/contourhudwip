@@ -41,14 +41,14 @@
 		{
 			"ypos"			"119"
 			"zpos"			"3"
-			"tall"			"13"
+			"tall"			"12"
 			"image"			"replay/thumbnails/mvm/cart/cart_track"
 		}
 
 		"if_single_with_hills"
 		{
 			"ypos"			"119"
-			"tall"			"13"
+			"tall"			"12"
 			"image"			"replay/thumbnails/mvm/cart/cart_track"
 		}
 	}
@@ -70,7 +70,7 @@
 		{
 			"ypos"			"119"
 			"zpos"			"3"
-			"tall"			"13"
+			"tall"			"12"
 			"visible"		"1"
 		}
 	}
@@ -80,10 +80,10 @@
 		"ControlName"	"ImagePanel"
 		"fieldName"		"HomeCPIcon"
 		"xpos"			"59"
-		"ypos"			"108"
+		"ypos"			"110"
 		"zpos"			"1"
-		"wide"			"34"
-		"tall"			"34"
+		"wide"			"30"
+		"tall"			"30"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
@@ -117,12 +117,12 @@
 
 		"if_multiple_trains_top"
 		{
-			"ypos"			"108"
+			"ypos"			"110"
 		}
 
 		"if_multiple_trains_bottom"
 		{
-			"ypos"			"108"
+			"ypos"			"110"
 		}
 
 		"if_multiple_trains_red"
@@ -141,10 +141,10 @@
 		"ControlName"	"ImagePanel"
 		"fieldName"		"SimpleControlPointTemplate"
 		"xpos"			"60"
-		"ypos"			"108"
+		"ypos"			"110"
 		"zpos"			"1"
-		"wide"			"34"
-		"tall"			"34"
+		"wide"			"30"
+		"tall"			"30"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"0"
@@ -157,7 +157,7 @@
 		"if_multiple_trains"
 		{
 			"xpos"			"61"
-			"ypos"			"108"
+			"ypos"			"110"
 			"zpos"			"5"
 		}
 	}

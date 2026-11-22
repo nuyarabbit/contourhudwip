@@ -19,12 +19,14 @@
 	"ItemEffectMeterLabel"
 	{
 		"xpos"					"49"
+		"xpos_minmode"			"48"
 		"wide"					"32"
 	}
 
 	"ItemEffectMeter"
 	{
 		"xpos"					"47"
+		"xpos_minmode"			"48"
 		"wide"					"33"
 	}
 }

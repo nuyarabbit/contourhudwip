@@ -3,13 +3,11 @@
 	HudPlayerStatus
 	{
 		"fieldName" "HudPlayerStatus"
-
 		"visible" "1"
 		"enabled" "1"
-
 		"xpos"	"0"
 		"ypos"	"0"
-
+		"ypos_minmode"	"16"
 		"wide"	"f0"
 		"tall"	"480"
 	}
@@ -17,18 +15,14 @@
 	HudWeaponAmmo
 	{
 		"fieldName" "HudWeaponAmmo"
-
 		"visible" "1"
 		"enabled" "1"
-
 		"xpos"	"0"
 		"ypos"	"0"
 		"zpos"	"2"
-
+		"ypos_minmode"	"16"
 		"wide"	"f0"
 		"tall"	"480"
-
-		"xpos_minmode"	"-60"
 	}
 	
 	HudObjectiveStatus
@@ -90,7 +84,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"xpos"			"0"
-		"ypos"			"-6"
+		"ypos"			"-14"
 		"zpos"			"1"			// draw in front of ammo
 		"wide"			"f0"
 		"tall"			"480"
@@ -104,7 +98,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"xpos"			"0"
-		"ypos"			"-6"
+		"ypos"			"-14"
 		"zpos"			"1"			// draw in front of ammo
 		"wide"			"f0"
 		"tall"			"480"
@@ -233,7 +227,7 @@
 		"visible" 	"0"
 		"enabled" 	"1"
 		"xpos"		"c-126"
-		"ypos"		"285"
+		"ypos"		"376"
 		"wide"	 	"252"
 		"tall"	 	"35"
 		"priority"	"40"
@@ -955,10 +949,11 @@
 		"fieldName" 	"HudMenuEngyBuild"
 		"visible" 		"1"
 		"enabled" 		"1"
-		"xpos"			"c-225"
-		"ypos"			"c-55"
-		"wide"			"450"
-		"tall"			"195"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"10"
+		"wide"			"f0"
+		"tall"			"480"
 		"PaintBackgroundType"	"0"
 	}
 	
@@ -967,10 +962,11 @@
 		"fieldName" 	"HudMenuEngyDestroy"
 		"visible" 		"1"
 		"enabled" 		"1"
-		"xpos"			"c-225"
-		"ypos"			"c-59"
-		"wide"			"450"
-		"tall"			"200"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"10"
+		"wide"			"f0"
+		"tall"			"480"
 		"PaintBackgroundType"	"0"
 	}
 
@@ -979,10 +975,11 @@
 		"fieldName" 	"HudEurekaEffectTeleportMenu"
 		"visible" 		"1"
 		"enabled" 		"1"
-		"xpos"			"c-125"
-		"ypos"			"c-55"
-		"wide"			"250"
-		"tall"			"195"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"10"
+		"wide"			"f0"
+		"tall"			"480"
 		"PaintBackgroundType"	"0"
 	}
 	
@@ -991,12 +988,11 @@
 		"fieldName" 	"HudMenuSpyDisguise"
 		"visible" 		"1"
 		"enabled" 		"1"
-		"xpos"			"c-235"
-		"ypos"			"c-52"
-		"ypos_hidef"	"c-42"
-		"ypos_lodef"	"c-42"
-		"wide"			"470"
-		"tall"			"200"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"10"
+		"wide"			"f0"
+		"tall"			"480"
 		"PaintBackgroundType"	"0"
 	}	
 	
@@ -1007,6 +1003,7 @@
 		"enabled"		"1"
 		"xpos"			"r162"
 		"ypos"			"r52"
+		"ypos_minmode"			"r36"
 		"wide"			"100"
 		"tall"			"50"
 	}	
@@ -1353,12 +1350,11 @@
 		"fieldName" 	"HudMenuTauntSelection"
 		"visible" 		"1"
 		"enabled" 		"1"
-		"xpos"			"c-235"
-		"ypos"			"c-52"
-		"ypos_hidef"	"c-42"
-		"ypos_lodef"	"c-42"
-		"wide"			"470"
-		"tall"			"200"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"10"
+		"wide"			"f0"
+		"tall"			"480"
 		"PaintBackgroundType"	"0"
 	}
 

@@ -77,7 +77,7 @@
 		"ypos"			"-39"
 		"zpos"			"2"
 		"wide"			"64"
-		"tall"			"18"
+		"tall"			"22"
 		"autoResize"	"1"
 		"pinCorner"		"2"
 		"visible"		"1"
@@ -87,7 +87,7 @@
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"
-		"font"			"HudFontMediumBoldShadow"
+		"font"			"HudFontMediumShadow"
 
 		"pin_to_sibling"	"Background"
 	}
@@ -100,7 +100,7 @@
 		"ypos"			"-39"
 		"zpos"			"2"
 		"wide"			"64"
-		"tall"			"18"
+		"tall"			"22"
 		"autoResize"	"1"
 		"pinCorner"		"2"
 		"visible"		"1"
@@ -110,7 +110,7 @@
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"
-		"font"			"HudFontMediumBoldShadow"
+		"font"			"HudFontMediumShadow"
 
 		"pin_to_sibling"	"Background"
 	}
