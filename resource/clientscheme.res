@@ -1568,8 +1568,6 @@ Scheme
 			{
 				"name"		"TF2 Secondary"
 				"tall"		"18"
-				"tall_hidef"	"24"
-				"tall_lodef"	"18"
 				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
@@ -1601,7 +1599,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Verdana"
+				"name"		"TF2 Secondary"
+				"dropshadow"	"1"
 				"tall"		"9"
 				"weight"	"500"
 				"additive"	"0"
@@ -1612,7 +1611,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Verdana"
+				"name"		"TF2 Secondary"
+				"dropshadow"	"1"
 				"tall"		"8"
 				"weight"	"500"
 				"additive"	"0"
@@ -1623,7 +1623,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Verdana"
+				"name"		"TF2 Secondary"
+				"dropshadow"	"1"
 				"tall"		"8"
 				"weight"	"500"
 				"additive"	"0"
@@ -3858,12 +3859,25 @@ Scheme
 			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"6"
 		}
-		TFFatLineBorderPureBG
+		TFTanLightBG
 		{
 			"bordertype"			"scalable_image"
 			"backgroundtype"		"2"
 
-			"image"					"replay/thumbnails/hud/color_panel_tan"
+			"image"					"replay/thumbnails/hud/color_panel_tanlight"
+
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
+
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
+		}
+		TFTanDarkerBG
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+
+			"image"					"replay/thumbnails/hud/color_panel_tandarker"
 
 			"src_corner_height"		"23"				// pixels inside the image
 			"src_corner_width"		"23"

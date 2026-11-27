@@ -41,7 +41,7 @@
 		"fieldName"		"BuildingIcon"
 		"xpos"			"9"
 		"ypos"			"19"
-		"zpos"			"0"
+		"zpos"			"10"
 		"wide"			"50"
 		"tall"			"50"
 		"visible"		"1"

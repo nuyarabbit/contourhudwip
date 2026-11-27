@@ -41,11 +41,11 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"../hud/color_panel_brown"
+		"image"			"replay/thumbnails/hud/color_panel_brown"
 		"scaleImage"		"1"
-		"teambg_1"		"../hud/color_panel_brown"
-		"teambg_2"		"../hud/color_panel_red"
-		"teambg_3"		"../hud/color_panel_blu"
+		"teambg_1"		"replay/thumbnails/hud/color_panel_brown"
+		"teambg_2"		"replay/thumbnails/hud/color_panel_red"
+		"teambg_3"		"replay/thumbnails/hud/color_panel_blue"
 		
 		"src_corner_height"		"40"				// pixels inside the image
 		"src_corner_width"		"40"
@@ -110,20 +110,4 @@
 		"HealthDeathWarningColor"	"HUDDeathWarning"
 		"TextColor"		"HudOffWhite"
 	}	
-
-	"DisguisePanelDivider"
-	{
-		"ControlName"		"EditablePanel"
-		"fieldName"		"DisguisePanelDivider"
-		"xpos"			"47"
-		"ypos"			"32"
-		"zpos"			"10"
-		"wide"			"2"
-		"tall"			"28"
-		"visible"		"1"
-		"enabled"		"1"
-		"bgcolor_override"	"TanLight"
-	}
-
-
 }

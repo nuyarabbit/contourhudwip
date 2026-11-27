@@ -101,7 +101,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"WeaponTauntLabel"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"xpos"			"c-174"
 		"ypos"			"c72"
 		"zpos"			"2"
@@ -121,7 +121,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"CancelLabel"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"xpos"			"c-174"
 		"ypos"			"c82"
 		"zpos"			"2"

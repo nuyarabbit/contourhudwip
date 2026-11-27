@@ -5,7 +5,7 @@
 		"ControlName"		"EditablePanel"
 		"fieldName"			"ObjectiveStatusFlagPanel"
 		"xpos"				"0"
-		"ypos"				"0"
+		"ypos"				"-1"
 		"zpos"				"1"
 		"wide"				"f0"
 		"tall"				"480"
@@ -22,14 +22,14 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"LeftSideBG"
-		"xpos"			"c-150"
+		"xpos"			"c-99"
 		"ypos"			"r80"
 		"zpos"			"1"
 		"wide"			"110"
 		"tall"			"110"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/mvm/ctf_blue"
+		"image"			"replay/thumbnails/hud/hud_objective_flag_blue"
 		"scaleImage"	"1"
 		
 		"if_hybrid"
@@ -57,15 +57,17 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"RightSideBG"
-		"xpos"			"c41"
-		"ypos"			"r80"
+		"xpos"			"-88"
+		"ypos"			"0"
 		"zpos"			"1"
 		"wide"			"110"
 		"tall"			"110"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/mvm/ctf_red"
-		"scaleImage"	"1"	
+		"image"			"replay/thumbnails/hud/hud_objective_flag_red"
+		"scaleImage"	"1"
+
+		"pin_to_sibling"	"LeftSideBG"
 		
 		"if_hybrid"
 		{
@@ -92,17 +94,19 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"BlueScore"
-		"xpos"			"c-132"
-		"ypos"			"r44"
+		"xpos"			"30"
+		"ypos"			"-38"
 		"zpos"			"8"
 		"wide"			"75"
 		"tall"			"35"
 		"visible"		"1"
 		"enabled"		"1"
-		"textAlignment"	"center"
+		"textAlignment"	"east"
 		"labelText"		"%bluescore%"
-		"font"			"HudFontBiggerBold"
+		"font"			"HudFontMediumBigBold"
 		"fgcolor"		"TanLight"
+
+		"pin_to_sibling"	"LeftSideBG"
 		
 		"if_hybrid"
 		{
@@ -129,16 +133,16 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"BlueScoreShadow"
-		"xpos"			"-3"
-		"ypos"			"-3"
+		"xpos"			"-2"
+		"ypos"			"-2"
 		"zpos"			"7"
 		"wide"			"75"
 		"tall"			"35"
 		"visible"		"1"
 		"enabled"		"1"
-		"textAlignment"	"center"
+		"textAlignment"	"east"
 		"labelText"		"%bluescore%"
-		"font"			"HudFontBiggerBold"
+		"font"			"HudFontMediumBigBold"
 		"fgcolor"		"TanDarker"
 
 		"pin_to_sibling"	"BlueScore"
@@ -168,17 +172,19 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"RedScore"
-		"xpos"			"c58"
-		"ypos"			"r44"
+		"xpos"			"-60"
+		"ypos"			"-38"
 		"zpos"			"8"
 		"wide"			"75"
 		"tall"			"35"
 		"visible"		"1"
 		"enabled"		"1"
-		"textAlignment"	"center"
+		"textAlignment"	"west"
 		"labelText"		"%redscore%"
-		"font"			"HudFontBiggerBold"
-		"fgcolor"		"TanLight"		
+		"font"			"HudFontMediumBigBold"
+		"fgcolor"		"TanLight"
+
+		"pin_to_sibling"	"RightSideBG"
 		
 		"if_hybrid"
 		{
@@ -205,16 +211,16 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"RedScoreShadow"
-		"xpos"			"-3"
-		"ypos"			"-3"
+		"xpos"			"-2"
+		"ypos"			"-2"
 		"zpos"			"7"
 		"wide"			"75"
 		"tall"			"35"
 		"visible"		"1"
 		"enabled"		"1"
-		"textAlignment"	"center"
+		"textAlignment"	"west"
 		"labelText"		"%redscore%"
-		"font"			"HudFontBiggerBold"
+		"font"			"HudFontMediumBigBold"
 		"fgcolor"		"TanDarker"
 
 		"pin_to_sibling"	"RedScore"
@@ -286,21 +292,20 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PlayingTo"
-		"xpos"			"c-55"	[$WIN32]
-		"ypos"			"r26"	[$WIN32]
+		"xpos"			"c-45"	[$WIN32]
+		"ypos"			"r27"	[$WIN32]
 		"zpos"			"4"
-		"wide"			"110"	[$WIN32]
-		"tall"			"16"
+		"wide"			"90"	[$WIN32]
+		"tall"			"19"
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"#TF_PlayingTo"
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"
-		"font"			"HudFontSmallShadow"
+		"font"			"HudFontSmallestShadow"
 		"fgcolor"		"TanLight"
-		"PaintBackgroundType"	"2"
-		"bgcolor_override"	"TanDarkerTransparent"
+		"border"	"TFFatLineBorderOpaque"
 		
 		"if_hybrid"
 		{
@@ -327,14 +332,15 @@
 	{
 		"ControlName"	"CTFFlagStatus"
 		"fieldName"		"BlueFlag"
-		"xpos"			"c-135"
-		"ypos"			"r95"	[$WIN32]
-		"ypos"			"r116"	[$X360]
+		"xpos"			"5"
+		"ypos"			"0"	[$WIN32]
 		"zpos"			"5"
 		"wide"			"160"
 		"tall"			"90"
 		"visible"		"1"
 		"enabled"		"1"
+
+		"pin_to_sibling"	"LeftSideBG"
 		
 		"if_hybrid"
 		{
@@ -372,14 +378,15 @@
 	{
 		"ControlName"	"CTFFlagStatus"
 		"fieldName"		"RedFlag"
-		"xpos"			"c-25"
-		"ypos"			"r95"	[$WIN32]
-		"ypos"			"r116"	[$X360]
+		"xpos"			"25"
+		"ypos"			"0"	[$WIN32]
 		"zpos"			"5"
 		"wide"			"160"
 		"tall"			"90"
 		"visible"		"1"
 		"enabled"		"1"
+
+		"pin_to_sibling"	"RightSideBG"
 				
 		"if_hybrid"
 		{
@@ -412,12 +419,12 @@
 	{
 		"ControlName"	"CTFArrowPanel"
 		"fieldName"		"CaptureFlag"
-		"xpos"			"c-40"
+		"xpos"			"cs-0.5"
 		"ypos"			"r95"	[$WIN32]
 		"ypos"			"r116"	[$X360]
 		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"80"
+		"wide"			"60"
+		"tall"			"60"
 		"visible"		"0"
 		"enabled"		"1"
 		
@@ -452,18 +459,18 @@
 		"ControlName"	"CExLabel"
 		"fieldName"		"PoisonTimeLabel"
 		"xpos"			"cs-0.5"
-		"ypos"			"r65"
-		"zpos"			"6"
-		"wide"			"40"
+		"ypos"			"r75"
+		"zpos"			"7"
+		"wide"			"42"
 		"tall"			"20"
 		"visible"		"0"
 		"enabled"		"1"
 		"textAlignment"	"center"	
 		"labelText"		"%redscore%"
-		"font"			"HudFontMediumBold"
+		"font"			"HudFontMediumBoldShadow"
 		"fgcolor"		"TanLight"
 	}
-	
+
 	"SpecCarriedImage"
 	{
 		"ControlName"	"ImagePanel"

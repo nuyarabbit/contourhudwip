@@ -68,9 +68,9 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"FreezePanelBase"
-		"xpos"			"r557"
+		"xpos"			"r559"
 		"ypos"			"200"
-		"wide"			"267"		
+		"wide"			"267"
 		"tall"			"200"		
 		"visible"		"1"
 

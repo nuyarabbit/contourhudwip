@@ -7,8 +7,8 @@
 		"xpos"			"cs-0.5"
 		"ypos"			"c35"
 		"zpos"			"0"
-		"wide"			"249"
-		"tall"			"135"
+		"wide"			"256"
+		"tall"			"137"
 		"visible"		"1"
 		"enabled"		"1"
 		"scaleImage"	"1"
@@ -22,7 +22,7 @@
 		"xpos"			"cs-0.5"
 		"ypos"			"c35"
 		"zpos"			"1"
-		"wide"			"249"
+		"wide"			"256"
 		"tall"			"40"
 		"visible"		"1"
 		"enabled"		"1"
@@ -135,9 +135,9 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"active_item_1"
-		"xpos"			"25"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"c-127"
+		"ypos"			"c78"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
@@ -147,45 +147,51 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"active_item_2"
-		"xpos"			"125"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
+
+		"pin_to_sibling"	"active_item_1"
 	}
 
 	"active_item_3"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"active_item_3"
-		"xpos"			"225"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
+
+		"pin_to_sibling"	"active_item_2"
 	}
 
 	"active_item_4"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"active_item_4"
-		"xpos"			"325"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
+
+		"pin_to_sibling"	"active_item_3"
 	}
 
 	"already_built_item_1"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"already_built_item_1"
-		"xpos"			"25"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"c-127"
+		"ypos"			"c78"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
@@ -195,36 +201,42 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"already_built_item_2"
-		"xpos"			"125"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_1"
 	}
 
 	"already_built_item_3"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"already_built_item_3"
-		"xpos"			"225"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_2"
 	}
 
 	"already_built_item_4"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"already_built_item_4"
-		"xpos"			"325"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_3"
 	}
 
 	"cant_afford_item_1"
@@ -255,24 +267,28 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"cant_afford_item_3"
-		"xpos"			"225"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_2"
 	}
 
 	"cant_afford_item_4"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"cant_afford_item_4"
-		"xpos"			"325"
-		"ypos"			"47"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_3"
 	}
 
 	"unavailable_item_1"
