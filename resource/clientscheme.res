@@ -101,7 +101,6 @@ Scheme
 		"TanDarker"				"46 43 42 255"
 		"TanDarkerTransparent"	"46 43 42 191.25"
 		"TanLightTransparent"	"235 226 202 191.25"
-		"OverYellow"			"255 177 78 255"
 
 		"StoreDarkTan"			"131 121 104 255"
 		"StoreGreen"			"76 107 34 255"
@@ -3878,6 +3877,32 @@ Scheme
 			"backgroundtype"		"2"
 
 			"image"					"replay/thumbnails/hud/color_panel_tandarker"
+
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
+
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
+		}
+		TFTanDarkerTanDarkBG
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+
+			"image"					"replay/thumbnails/hud/color_panel_tandarker_tandark"
+
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
+
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
+		}
+		TFTanDarkerRedBG
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+
+			"image"					"replay/thumbnails/hud/color_panel_tandarker_red"
 
 			"src_corner_height"		"23"				// pixels inside the image
 			"src_corner_width"		"23"

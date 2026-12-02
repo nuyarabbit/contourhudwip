@@ -168,8 +168,8 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PlayerStatusHealthValueShadow"
-		"xpos"			"-3"
-		"ypos"			"-3"
+		"xpos"			"-2"
+		"ypos"			"-2"
 		"zpos"			"5"
 		"wide"			"100"
 		"tall"			"35"
@@ -195,8 +195,8 @@
 		"enabled"		"1"
 		"labelText"		"%MaxHealth%"
 		"textAlignment"	"center"
-		"font"			"HudFontSmallShadow"
-		"fgcolor"		"TanDark"
+		"font"			"HudFontSmall"
+		"fgcolor"		"TanLight"
 
 		"pin_to_sibling"	"NewPlayerStatusClassImageBGIcon"
 	}

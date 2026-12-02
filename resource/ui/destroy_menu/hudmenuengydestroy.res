@@ -117,9 +117,9 @@
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"active_item_1"
-		"xpos"			"25"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"c-127"
+		"ypos"			"c78"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
@@ -129,36 +129,42 @@
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"active_item_2"
-		"xpos"			"125"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_1"
 	}
 
 	"active_item_3"
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"active_item_3"
-		"xpos"			"225"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_2"
 	}
 
 	"active_item_4"
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"active_item_4"
-		"xpos"			"325"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"0"
+
+		"pin_to_sibling"	"active_item_3"
 	}
 
 	"inactive_item_1"

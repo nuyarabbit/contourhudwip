@@ -15,6 +15,12 @@ Scheme
 	// this is a list of all the colors used by the scheme
 	Colors
 	{
+		"TanDark"				"117 107 94 255"
+		"TanLight"				"235 226 202 255"
+		"TanDarker"				"46 43 42 255"
+		"TanDarkerTransparent"	"46 43 42 191.25"
+		"TanLightTransparent"	"235 226 202 191.25"
+
 		// base colors
 		"White"				"255 255 255 255"
 		"OffWhite"			"216 216 216 255"
@@ -46,7 +52,7 @@ Scheme
 		Button.DepressedTextColor		"White"
 		Button.DepressedBgColor			"Blank"
 		Button.FocusBorderColor			"Black"
-		
+
 		CheckButton.TextColor			"OffWhite"
 		CheckButton.SelectedTextColor	"White"
 		CheckButton.BgColor				"TransparentBlack"
@@ -114,7 +120,7 @@ Scheme
 		Menu.TextInset					"6"
 
 		Panel.FgColor					"Blank"
-		Panel.BgColor					"DullWhite"
+		Panel.BgColor					"TanDarkerTransparent"
 
 		ProgressBar.FgColor				"White"
 		ProgressBar.BgColor				"TransparentBlack"
@@ -269,7 +275,7 @@ Scheme
 				"antialias"	"1"
 			}
 		}
-		
+
 		// this is the symbol font
 		"Marlett"
 		{
@@ -421,12 +427,12 @@ Scheme
 	// describes all the border types
 	Borders
 	{
-		BaseBorder		DepressedBorder
-		ButtonBorder	RaisedBorder
-		ComboBoxBorder	DepressedBorder
-		MenuBorder		RaisedBorder
-		BrowserBorder	DepressedBorder
-		PropertySheetBorder	RaisedBorder
+		BaseBorder		TitleButtonDisabledBorder
+		ButtonBorder	TitleButtonDisabledBorder
+		ComboBoxBorder	TitleButtonDisabledBorder
+		MenuBorder		TitleButtonDisabledBorder
+		BrowserBorder	TitleButtonDisabledBorder
+		PropertySheetBorder	TitleButtonDisabledBorder
 
 		FrameBorder
 		{
@@ -512,7 +518,7 @@ Scheme
 				}
 			}
 		}
-		
+
 		TitleButtonBorder
 		{
 			"backgroundtype" "0"
@@ -567,7 +573,7 @@ Scheme
 				}
 			}
 		}
-		
+
 		ScrollBarButtonDepressedBorder
 		{
 			"inset" "2 2 0 0"
@@ -818,7 +824,7 @@ Scheme
 	CustomFontFiles
 	{
 		"1"		"resource/HALFLIFE2.ttf"
-		"2"		"resource/HL2EP2.ttf"		
+		"2"		"resource/HL2EP2.ttf"
 		"10"		"resource/linux_fonts/DejaVuSans.ttf"
 		"11"		"resource/linux_fonts/DejaVuSans-Bold.ttf"
 		"12"		"resource/linux_fonts/DejaVuSans-BoldOblique.ttf"

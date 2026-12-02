@@ -32,7 +32,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"scaleImage"	"1"
-		"border"			"TFTanDarkerBG"
+		"border"			"TFTanDarkerTanDarkBG"
 	}
 
 	"CantBuildReason"
@@ -40,8 +40,8 @@
 		"ControlName"	"CExLabel"
 		"fieldName"		"CantBuildReason"
 		"font"			"Default"
-		"xpos"			"10"
-		"ypos"			"48"
+		"xpos"			"-6"
+		"ypos"			"36"
 		"zpos"			"2"
 		"wide"			"80"
 		"tall"			"18"
@@ -59,7 +59,7 @@
 	{
 		"ControlName"	"CIconPanel"
 		"fieldName"		"MetalIcon"
-		"xpos"			"10"
+		"xpos"			"8"
 		"ypos"			"18"
 		"zpos"			"1"
 		"wide"			"10"
@@ -77,7 +77,7 @@
 		"fieldName"		"CostLabel"
 		"font"			"HudFontSmall"
 		"fgcolor"		"TanDark"
-		"xpos"			"23"
+		"xpos"			"20"
 		"ypos"			"17"
 		"zpos"			"1"
 		"wide"			"84"

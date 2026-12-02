@@ -41,6 +41,7 @@
 			"fieldName"		"itemmodelpanel"
 			"use_item_rendertarget" "0"
 			"useparentbg"		"1"
+			"inventory_image_type" "1" // High quality item image
 		}
 		
 		"ItemLabel"
@@ -151,7 +152,7 @@
 			"xpos"			"61"
 			"ypos"			"173"
 			"zpos"			"5"
-			"wide"			"252"
+			"wide"			"222"
 			"tall"			"18"
 			"autoResize"	"0"
 			"pinCorner"		"0"

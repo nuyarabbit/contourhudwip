@@ -83,7 +83,7 @@
 		"xpos"			"0"
 		"ypos"			"24"
 		"zpos"			"-100"
-		"tall"			"3"		// this needs to match the size of BottomBar
+		"tall"			"2"		// this needs to match the size of BottomBar
 		"wide"			"f0"
 		"autoResize"	"0"
 		"pinCorner"		"0"
@@ -115,7 +115,7 @@
 		"xpos"			"0"
 		"ypos"			"r26"
 		"zpos"			"-100"
-		"tall"			"3"		// this needs to match the size of BottomBar
+		"tall"			"2"		// this needs to match the size of BottomBar
 		"wide"			"f0"
 		"autoResize"	"0"
 		"pinCorner"		"0"
@@ -159,6 +159,7 @@
 
 		"pin_to_sibling"	"TFLogoSpinner"
 	}
+
 	"BuyBackLabel"
 	{
 		"ControlName"		"CExLabel"
@@ -177,45 +178,37 @@
 		"wrap"			"1"
 		"centerwrap"	"1"
 	}
+
 	"MapLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"MapLabel"
 		"font"			"HudFontSmallBold"
-		"fgcolor_override"	"TanDarker"
-		"xpos"			"r202"
-		"ypos"			"2"
-		"wide"			"200"
-		"tall"			"26"
+		"fgcolor_override"	"TanDark"
+		"xpos"			"r306"
+		"ypos"			"3"
+		"wide"			"300"
+		"tall"			"19"
 		"autoResize"		"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"map: cp_bridge"
-		"textAlignment"		"center"
-		"border"		"FlatBottomBrownSquircle"
+		"textAlignment"		"east"
 	}
+
 	"ClassOrTeamLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"ClassOrTeamLabel"
 		"xpos"			"c-85"
-		"xpos_hidef"	"c-65"
-		"xpos_lodef"	"40"
 		"ypos"			"68"
-		"ypos_hidef"	"90"
-		"ypos_lodef"	"30"	
 		"wide"			"170"
-		"wide_hidef"	"130"
-		"wide_lodef"	"220"
 		"tall"			"15"
-		"tall_lodef"	"25"
 		"zpos"			"2"
 		"autoResize"		"0"
 		"pinCorner"		"0"
-		"visible"		"1"	[$WIN32]
-		"visible_minmode"		"0"
-		"visible"		"0"	[$X360]
+		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"#TF_Spectator_ChangeTeam"
 		"textAlignment"		"center"
@@ -226,47 +219,25 @@
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"SwitchCamModeKeyLabel"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"wide"			"0"
-		"tall"			"0"
-		"visible"		"0"
-		"enabled"		"0"
-	}
-
-	"SwitchCamModeKeyImage"
-	{
-		"ControlName"		"ImagePanel"
-		"fieldName"		"SwitchCamModeKeyImage"
 		"xpos"			"5"
-		"ypos"			"64"
-		"wide"			"10"
-		"tall"			"10"
+		"ypos"			"10"
+		"wide"			"60"
+		"tall"			"20"
 		"autoResize"		"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/icons/spacebar_key"
-		"scaleImage"	"1"
+		"labelText"		"#TF_Spectator_ChangeTeam"
+		"textAlignment"		"east"
+		"font"			"SpectatorKeyHints"
 	}
 
 	"SwitchCamModeLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"SwitchCamModeLabel"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"wide"			"0"
-		"tall"			"0"
-		"visible"		"1"
-		"enabled"		"1"
-	}
-	"NewSwitchCamModeLabel"
-	{
-		"ControlName"		"CExLabel"
-		"fieldName"		"NewSwitchCamModeLabel"
-		"xpos"			"-15"
-		"ypos"			"5"
+		"xpos"			"80"
+		"ypos"			"10"
 		"wide"			"125"
 		"tall"			"20"
 		"autoResize"		"0"
@@ -276,43 +247,31 @@
 		"labelText"		"#TF_Spectator_SwitchCamMode"
 		"textAlignment"		"west"
 		"font"			"SpectatorKeyHints"
-
-		"pin_to_sibling"	"SwitchCamModeKeyImage"
 	}
+
 	"CycleTargetFwdKeyLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"CycleTargetFwdKeyLabel"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"wide"			"0"
-		"tall"			"0"
-		"visible"		"0"
-		"enabled"		"0"
-	}
-
-	"FwdKeyImage"
-	{
-		"ControlName"		"ImagePanel"
-		"fieldName"		"FwdKeyImage"
 		"xpos"			"5"
-		"ypos"			"36"
-		"wide"			"10"
-		"tall"			"10"
+		"ypos"			"20"
+		"wide"			"60"
+		"tall"			"20"
 		"autoResize"		"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/icons/mouse_lclick"
-		"scaleImage"	"1"
+		"labelText"		"#TF_Spectator_ClassOrTeamKey"
+		"textAlignment"		"east"
+		"font"			"SpectatorKeyHints"
 	}
 
 	"CycleTargetFwdLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"CycleTargetFwdLabel"
-		"xpos"			"-15"
-		"ypos"			"5"
+		"xpos"			"80"
+		"ypos"			"20"
 		"wide"			"125"
 		"tall"			"20"
 		"autoResize"		"0"
@@ -322,44 +281,31 @@
 		"labelText"		"#TF_Spectator_CycleTargetFwd"
 		"textAlignment"		"west"
 		"font"			"SpectatorKeyHints"
-
-		"pin_to_sibling"	"FwdKeyImage"
 	}
 
 	"CycleTargetRevKeyLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"CycleTargetRevKeyLabel"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"wide"			"0"
-		"tall"			"0"
-		"visible"		"0"
-		"enabled"		"0"
-	}
-
-	"RevKeyImage"
-	{
-		"ControlName"		"ImagePanel"
-		"fieldName"		"RevKeyImage"
 		"xpos"			"5"
-		"ypos"			"50"
-		"wide"			"10"
-		"tall"			"10"
+		"ypos"			"30"
+		"wide"			"60"
+		"tall"			"20"
 		"autoResize"		"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/icons/mouse_rclick"
-		"scaleImage"	"1"
+		"labelText"		"#TF_Spectator_ClassOrTeamKey"
+		"textAlignment"		"east"
+		"font"			"SpectatorKeyHints"
 	}
 
 	"CycleTargetRevLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"CycleTargetRevLabel"
-		"xpos"			"-15"
-		"ypos"			"5"
+		"xpos"			"80"
+		"ypos"			"30"
 		"wide"			"125"
 		"tall"			"20"
 		"autoResize"		"0"
@@ -369,35 +315,35 @@
 		"labelText"		"#TF_Spectator_CycleTargetRev"
 		"textAlignment"		"west"
 		"font"			"SpectatorKeyHints"
-
-		"pin_to_sibling"	"RevKeyImage"
 	}
 
 	"TipBackground"
 	{
 		"ControlName"	"ScalableImagePanel"
 		"fieldName"	"TipBackground"
-		"xpos"			"14"
-		"ypos"			"r84"
+		"xpos"			"7"
+		"ypos"			"r103"
 		"zpos"			"-2"
 		"wide"			"186"
 		"tall"			"70"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"		"replay/thumbnails/mvm/spectator_tips_panel"
+		"image"		"replay/thumbnails/hud/color_panel_tandarker_tandark"
 		"scaleImage"		"1"
 
-		"src_corner_height"		"90"				// pixels inside the image
-		"src_corner_width"		"90"
-		"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
-		"draw_corner_height" 	"8"
+		"src_corner_height"		"23"				// pixels inside the image
+		"src_corner_width"		"23"
+
+		"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+		"draw_corner_height" 	"6"
 	}
+
 	"TipLabel"
 	{
 		"ControlName"		"CExLabel"
 		"fieldName"		"TipLabel"
-		"xpos"			"28"
-		"ypos"			"r82"
+		"xpos"			"21"
+		"ypos"			"r100"
 		"wide"			"160"
 		"tall"			"64"
 		"autoResize"		"0"
@@ -407,7 +353,7 @@
 		"labelText"		"%tip%"
 		"textAlignment"		"west"
 		"font"			"SpectatorKeyHints"
-		"fgcolor_override"	"TanDarker"
+		"fgcolor_override"	"TanLight"
 		"wrap"			"1"
 	}
 
@@ -444,6 +390,7 @@
 			"fieldName"		"itemmodelpanel"
 			"use_item_rendertarget" "0"
 			"useparentbg"		"1"
+			"inventory_image_type" "1" // High quality item image
 		}
 		
 		"ItemLabel"
@@ -465,7 +412,8 @@
 			"dulltext"		"0"
 			"brighttext"	"0"
 		}
-	}	
+	}
+
 	"spectator_extras"
 	{
 		"ControlName"	"EditablePanel"
