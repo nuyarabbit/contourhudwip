@@ -3910,6 +3910,32 @@ Scheme
 			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"6"
 		}
+		TFTanDarkerRedTeamBG
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+
+			"image"					"replay/thumbnails/hud/color_panel_tandarker_redteam"
+
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
+
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
+		}
+		TFTanDarkerBlueTeamBG
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+
+			"image"					"replay/thumbnails/hud/color_panel_tandarker_blueteam"
+
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
+
+			"draw_corner_width"		"6"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"6"
+		}
 		FlatBottomBrownSquircle
 		{
 			"bordertype"			"scalable_image"

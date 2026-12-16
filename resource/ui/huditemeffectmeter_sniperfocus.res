@@ -5,8 +5,4 @@
 	{
 		"image"			"replay/thumbnails/hud/glyph_scope"
 	}
-	"ItemEffectMeterIconShadow"
-	{
-		"image"			"replay/thumbnails/hud/glyph_scope_shadow"
-	}
 }

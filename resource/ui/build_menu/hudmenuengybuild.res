@@ -98,8 +98,8 @@
 		"fieldName"		"TitleLabelDropshadow"
 		"font"			"HudFontMediumBigBold"
 		"fgcolor"		"TanDarker"
-		"xpos"			"-3"			// align me to the left edge of the first selection
-		"ypos"			"-3"
+		"xpos"			"-2"			// align me to the left edge of the first selection
+		"ypos"			"-2"
 		"zpos"			"3"
 		"wide"			"360"
 		"tall"			"38"

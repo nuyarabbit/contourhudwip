@@ -185,7 +185,7 @@
 		"fieldName"		"MapLabel"
 		"font"			"HudFontSmallBold"
 		"fgcolor_override"	"TanDark"
-		"xpos"			"r306"
+		"xpos"			"r307"
 		"ypos"			"3"
 		"wide"			"300"
 		"tall"			"19"

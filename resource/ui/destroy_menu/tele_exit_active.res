@@ -19,89 +19,92 @@
 		"dulltext"		"0"
 		"brighttext"	"0"
 	}
-	
-	"ItemBackground"	
+
+	"ItemBackground"
 	{
-		"ControlName"	"CIconPanel"
+		"ControlName"	"EditablePanel"
 		"fieldName"		"ItemBackground"
 		"xpos"			"4"
 		"ypos"			"14"
 		"zpos"			"0"
-		"wide"			"98"
-		"tall"			"105"
-		"visible"		"1"
-		"enabled"		"1"
-		"scaleImage"	"1"	
-		"icon"			"hud_menu_item_bg_outline"
-		"iconColor"		"ProgressOffWhite"
-	}
-	
-	"DestroyIcon"	
-	{
-		"ControlName"	"CIconPanel"
-		"fieldName"		"DestroyIcon"
-		"xpos"			"13"
-		"ypos"			"18"
-		"zpos"			"1"
-		"wide"			"70"
-		"tall"			"70"
-		"visible"		"1"
-		"enabled"		"1"
-		"scaleImage"	"1"	
-		"icon"			"ico_demolish"
-		"iconColor"		"255 255 255 255"
-	}
-		
-	"BuildingIcon"	
-	{
-		"ControlName"	"CIconPanel"
-		"fieldName"		"BuildingIcon"
-		"xpos"			"20"
-		"ypos"			"30"
-		"zpos"			"2"
 		"wide"			"60"
 		"tall"			"60"
 		"visible"		"1"
 		"enabled"		"1"
-		"scaleImage"	"1"	
+		"scaleImage"	"1"
+		"border"			"TFTanDarkerRedBG"
+	}
+
+	"DestroyIcon"
+	{
+		"ControlName"	"CIconPanel"
+		"fieldName"		"DestroyIcon"
+		"xpos"			"9"
+		"ypos"			"19"
+		"zpos"			"10"
+		"wide"			"50"
+		"tall"			"50"
+		"visible"		"1"
+		"enabled"		"1"
+		"scaleImage"	"1"
+		"icon"			"ico_demolish"
+		"iconColor"		"255 255 255 255"
+	}
+
+	"BuildingIcon"	
+	{
+		"ControlName"	"CIconPanel"
+		"fieldName"		"BuildingIcon"
+		"xpos"			"9"
+		"ypos"			"19"
+		"zpos"			"15"
+		"wide"			"50"
+		"tall"			"50"
+		"visible"		"1"
+		"enabled"		"1"
+		"scaleImage"	"1"
 		"icon"			"obj_status_tele_exit"
 		"iconColor"		"255 255 255 128"
 	}
 		
-	"NumberBg"	
+	"NumberBg"
 	{
 		"ControlName"	"CIconPanel"
 		"fieldName"		"NumberBg"
-		"xpos"			"41"
-		"ypos"			"99"
+		"xpos"			"-24"
+		"ypos"			"-61"
 		"zpos"			"0"
-		"wide"			"18"
-		"tall"			"18"
+		"wide"			"15"
+		"tall"			"15"
 		"visible"		"1"
 		"enabled"		"1"
-		"scaleImage"	"1"	
+		"scaleImage"	"1"
 		"icon"			"ico_key_blank"
 		"iconColor"		"255 255 255 255"
+
+		"pin_to_sibling"	"ItemBackground"
 	}
-	
+
 	"NumberLabel"
-	{	
+	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel"
-		"font"			"HudMenuNumberFont"
-		"fgcolor"		"Black"
+		"font"			"DefaultBold"
+		"fgcolor"		"TanDarker"
 		"xpos"			"0"
-		"ypos"			"98"
-		"zpos"			"1"
-		"wide"			"100"
-		"tall"			"18"
+		"ypos"			"0"
+		"zpos"			"5"
+		"wide"			"15"
+		"tall"			"15"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"4"
-		"textAlignment"	"Center"
+		"textAlignment"	"center"
 		"dulltext"		"1"
 		"brighttext"	"0"
+
+		"pin_to_sibling"	"NumberBg"
 	}
 }

@@ -50,22 +50,6 @@
 
 		"pin_to_sibling"	"NewPlayerStatusClassImageBG"
 	}
-	"HudWeaponAmmoBGIconFill"
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"HudWeaponAmmoBGIconFill"
-		"xpos"			"-1"
-		"ypos"			"-1"
-		"zpos"			"9"
-		"wide"			"20"
-		"tall"			"20"
-		"visible"		"1"
-		"enabled"		"1"
-		"image"			"replay/thumbnails/hud/glyph_fill"
-		"scaleImage"	"1"
-
-		"pin_to_sibling"	"NewPlayerStatusClassImageBGIcon"
-	}
 
 	"NewPlayerStatusClassImageBGLow"
 	{
@@ -195,10 +179,28 @@
 		"enabled"		"1"
 		"labelText"		"%MaxHealth%"
 		"textAlignment"	"center"
-		"font"			"HudFontSmall"
-		"fgcolor"		"TanLight"
+		"font"			"HudFontSmallest"
+		"fgcolor"		"BrightYellow"
 
 		"pin_to_sibling"	"NewPlayerStatusClassImageBGIcon"
+	}
+	"PlayerStatusMaxHealthValueShadow"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"PlayerStatusMaxHealthValueShadow"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"9"
+		"wide"			"38"
+		"tall"			"17"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"%MaxHealth%"
+		"textAlignment"	"center"
+		"font"			"HudFontSmallest"
+		"fgcolor"		"TanDarker"
+
+		"pin_to_sibling"	"PlayerStatusMaxHealthValue"
 	}
 
 	"PlayerStatusBleedImage"

@@ -80,8 +80,8 @@
 		"fieldName"		"TitleLabelDropshadow"
 		"font"			"HudFontMediumBigBold"
 		"fgcolor"		"TanDarker"
-		"xpos"			"-3"			// align me to the left edge of the first selection
-		"ypos"			"-3"
+		"xpos"			"-2"			// align me to the left edge of the first selection
+		"ypos"			"-2"
 		"zpos"			"3"
 		"wide"			"360"
 		"tall"			"38"
@@ -171,9 +171,9 @@
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"inactive_item_1"
-		"xpos"			"25"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"c-127"
+		"ypos"			"c78"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
@@ -183,36 +183,42 @@
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"inactive_item_2"
-		"xpos"			"125"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
+
+		"pin_to_sibling"	"inactive_item_1"
 	}
 
 	"inactive_item_3"
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"inactive_item_3"
-		"xpos"			"225"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
+
+		"pin_to_sibling"	"inactive_item_2"
 	}
 
 	"inactive_item_4"
 	{
 		"ControlName"	"CEngyDestroyMenuItem"
 		"fieldName"		"inactive_item_4"
-		"xpos"			"325"
-		"ypos"			"51"
-		"zpos"			"1"
+		"xpos"			"-62"
+		"ypos"			"0"
+		"zpos"			"10"
 		"wide"			"100"
 		"tall"			"124"
 		"visible"		"1"
+
+		"pin_to_sibling"	"inactive_item_3"
 	}
 
 	"unavailable_item_1"

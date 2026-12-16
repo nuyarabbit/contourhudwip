@@ -20,19 +20,34 @@
 		"brighttext"	"0"
 	}
 	
-	"ClassIcon"	
+	"ItemBackground"
 	{
-		"ControlName"	"CIconPanel"
-		"fieldName"		"ClassIcon"
+		"ControlName"	"ImagePanel"
+		"fieldName"		"ItemBackground"
 		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"1"
+		"ypos"			"40"
+		"zpos"			"0"
 		"wide"			"45"
-		"tall"			"90"
+		"tall"			"45"
 		"visible"		"1"
 		"enabled"		"1"
-		"scaleImage"	"1"	
-		"icon"			"hud_menu_scout_blu"
+		"scaleImage"	"1"
+		"image"			"replay/thumbnails/hud/glyph_fill_blueteam"
+	}
+
+	"ClassIcon"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"ClassIcon"
+		"xpos"			"3"
+		"ypos"			"43"
+		"zpos"			"1"
+		"wide"			"40"
+		"tall"			"40"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/hud/scout"
+		"scaleImage"	"1"
 	}
 		
 	"NumberBg"	
@@ -40,7 +55,7 @@
 		"ControlName"	"CIconPanel"
 		"fieldName"		"NumberBg"
 		"xpos"			"15"
-		"ypos"			"90"
+		"ypos"			"86"
 		"zpos"			"0"
 		"wide"			"15"
 		"tall"			"15"

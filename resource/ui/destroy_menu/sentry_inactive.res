@@ -21,20 +21,19 @@
 		"brighttext"	"0"
 	}
 	
-	"ItemBackground"	
+	"ItemBackground"
 	{
-		"ControlName"	"CIconPanel"
+		"ControlName"	"EditablePanel"
 		"fieldName"		"ItemBackground"
 		"xpos"			"4"
 		"ypos"			"14"
 		"zpos"			"0"
-		"wide"			"98"
-		"tall"			"105"
+		"wide"			"60"
+		"tall"			"60"
 		"visible"		"1"
 		"enabled"		"1"
-		"scaleImage"	"1"	
-		"icon"			"hud_menu_item_bg_outline"
-		"iconColor"		"ProgressOffWhiteTransparent"
+		"scaleImage"	"1"
+		"border"			"TFTanDarkerTanDarkBG"
 	}
 	
 	"NotBuiltLabel"
@@ -42,8 +41,8 @@
 		"ControlName"	"CExLabel"
 		"fieldName"		"NotBuiltLabel"
 		"font"			"Default"
-		"xpos"			"10"
-		"ypos"			"48"
+		"xpos"			"-6"
+		"ypos"			"36"
 		"zpos"			"2"
 		"wide"			"80"
 		"tall"			"18"
@@ -77,40 +76,45 @@
 		"brighttext"	"0"
 	}		
 			
-	"NumberBg"	
+	"NumberBg"
 	{
 		"ControlName"	"CIconPanel"
 		"fieldName"		"NumberBg"
-		"xpos"			"41"
-		"ypos"			"99"
+		"xpos"			"-24"
+		"ypos"			"-61"
 		"zpos"			"0"
-		"wide"			"18"
-		"tall"			"18"
+		"wide"			"15"
+		"tall"			"15"
 		"visible"		"1"
 		"enabled"		"1"
-		"scaleImage"	"1"	
+		"scaleImage"	"1"
 		"icon"			"ico_key_blank"
 		"iconColor"		"255 255 255 128"
+
+		"pin_to_sibling"	"ItemBackground"
+
 	}
-	
+
 	"NumberLabel"
-	{	
+	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel"
-		"font"			"HudMenuNumberFont"
-		"fgcolor"		"Black"
+		"font"			"DefaultBold"
+		"fgcolor"		"TanDarker"
 		"xpos"			"0"
-		"ypos"			"98"
-		"zpos"			"1"
-		"wide"			"100"
-		"tall"			"18"
+		"ypos"			"0"
+		"zpos"			"5"
+		"wide"			"15"
+		"tall"			"15"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"1"
-		"textAlignment"	"Center"
+		"textAlignment"	"center"
 		"dulltext"		"1"
 		"brighttext"	"0"
+
+		"pin_to_sibling"	"NumberBg"
 	}
 }
