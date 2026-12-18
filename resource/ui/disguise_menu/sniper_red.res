@@ -24,11 +24,11 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"ItemBackground"
-		"xpos"			"0"
-		"ypos"			"40"
+		"xpos"			"3"
+		"ypos"			"43"
 		"zpos"			"0"
-		"wide"			"45"
-		"tall"			"45"
+		"wide"			"40"
+		"tall"			"40"
 		"visible"		"1"
 		"enabled"		"1"
 		"scaleImage"	"1"
@@ -55,7 +55,7 @@
 		"ControlName"	"CIconPanel"
 		"fieldName"		"NumberBg"
 		"xpos"			"15"
-		"ypos"			"88"
+		"ypos"			"90"
 		"zpos"			"0"
 		"wide"			"15"
 		"tall"			"15"
@@ -81,12 +81,12 @@
 		"pinCorner"		"0"
 		"visible"		"0"
 		"enabled"		"1"
-		"labelText"		"2"
+		"labelText"		"3"
 		"textAlignment"	"Center"
 		"dulltext"		"1"
 		"brighttext"	"0"
 	}
-	
+
 	"NumberLabel"
 	{
 		"ControlName"	"CExLabel"
@@ -102,7 +102,7 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"labelText"		"8"
+		"labelText"		"9"
 		"textAlignment"	"Center"
 		"dulltext"		"1"
 		"brighttext"	"0"

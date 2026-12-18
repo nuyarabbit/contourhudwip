@@ -1446,6 +1446,18 @@ Scheme
 				"antialias" "1"
 			}
 		}
+		"FontStorePriceShadow"
+		{
+			"1"
+			{
+				"name"		"TF2 Build"
+				"tall"		"9"
+				"weight"	"0"
+				"additive"	"0"
+				"antialias" "1"
+				"dropshadow"	"1"
+			}
+		}
 		"FontStorePrice"
 		{
 			"1"
@@ -2625,7 +2637,18 @@ Scheme
 				"antialias"	"1"
 			}
 		}
-		
+		"ItemFontNameSmallestShadow"
+		{
+			"1"
+			{
+				"name"		"TF2 Build"
+				"tall"		"8"
+				"weight"	"500"
+				"additive"	"0"
+				"antialias" "1"
+				"dropshadow"	"1"
+			}
+		}
 		"ItemFontNameSmallest"
 		{
 			"1"

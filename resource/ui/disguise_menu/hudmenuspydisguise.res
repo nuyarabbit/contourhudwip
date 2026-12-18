@@ -38,6 +38,20 @@
 		"draw_corner_height" 	"10"
 	}
 
+	"Divider"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"Divider"
+		"xpos"			"cs-0.5"
+		"ypos"			"c71"
+		"zpos"			"2"
+		"wide"			"478"
+		"tall"			"2"
+		"visible"		"1"
+		"enabled"		"1"
+		"bgcolor_override"		"TanLight"
+	}
+
 	"SpyIcon"
 	{
 		"ControlName"	"CIconPanel"
@@ -97,46 +111,6 @@
 		"pin_to_sibling"	"TitleLabel"
 	}
 	
-	"ToggleLabel"
-	{	
-		"ControlName"	"CExLabel"
-		"fieldName"		"ToggleLabel"
-		"font"			"Default"
-		"xpos"			"c-235"
-		"ypos"			"c72"
-		"zpos"			"2"
-		"wide"			"350"
-		"tall"			"13"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"labelText"		"#Hud_Menu_Spy_Minus_Toggle"
-		"textAlignment"	"Left"
-		"dulltext"		"0"
-		"brighttext"	"0"
-	}
-	
-	"CancelLabel"
-	{	
-		"ControlName"	"CExLabel"
-		"fieldName"		"CancelLabel"
-		"font"			"Default"
-		"xpos"			"c-115"
-		"ypos"			"c72"
-		"zpos"			"2"
-		"wide"			"350"
-		"tall"			"13"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"labelText"		"#Hud_Menu_Build_Cancel"
-		"textAlignment"	"east"
-		"dulltext"		"0"
-		"brighttext"	"0"
-	}
-	
 	"class_item_red_1"
 	{
 		"ControlName"	"EditablePanel"
@@ -169,7 +143,7 @@
 		"ypos"			"0"
 		"zpos"			"2"
 		"wide"			"45"
-		"tall"			"103"
+		"tall"			"120"
 		"visible"		"1"
 
 		"pin_to_sibling"	"class_item_red_1"
@@ -183,7 +157,7 @@
 		"ypos"			"0"
 		"zpos"			"2"
 		"wide"			"45"
-		"tall"			"103"
+		"tall"			"120"
 		"visible"		"0"
 
 		"pin_to_sibling"	"class_item_blue_1"
@@ -253,7 +227,7 @@
 		"ypos"			"286"
 		"zpos"			"2"
 		"wide"			"45"
-		"tall"			"103"
+		"tall"			"120"
 		"visible"		"1"
 	}	
 	
@@ -265,7 +239,7 @@
 		"ypos"			"286"
 		"zpos"			"2"
 		"wide"			"45"
-		"tall"			"103"
+		"tall"			"120"
 		"visible"		"0"
 	}
 	
@@ -333,7 +307,7 @@
 		"ypos"			"0"
 		"zpos"			"2"
 		"wide"			"45"
-		"tall"			"103"
+		"tall"			"120"
 		"visible"		"1"
 
 		"pin_to_sibling"	"class_item_red_7"
@@ -347,7 +321,7 @@
 		"ypos"			"0"
 		"zpos"			"2"
 		"wide"			"45"
-		"tall"			"103"
+		"tall"			"120"
 		"visible"		"0"
 
 		"pin_to_sibling"	"class_item_blue_7"

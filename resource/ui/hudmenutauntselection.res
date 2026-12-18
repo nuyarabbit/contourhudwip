@@ -38,6 +38,20 @@
 		"draw_corner_height" 	"10"
 	}
 
+	"Divider"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"Divider"
+		"xpos"			"cs-0.5"
+		"ypos"			"c71"
+		"zpos"			"2"
+		"wide"			"246"
+		"tall"			"2"
+		"visible"		"1"
+		"enabled"		"1"
+		"bgcolor_override"		"TanLight"
+	}
+
 	"IcoReelIcon"
 	{
 		"ControlName"	"CIconPanel"
@@ -97,46 +111,6 @@
 		"pin_to_sibling"	"TitleLabel"
 	}
 
-	"WeaponTauntLabel"
-	{	
-		"ControlName"	"CExLabel"
-		"fieldName"		"WeaponTauntLabel"
-		"font"			"Default"
-		"xpos"			"c-174"
-		"ypos"			"c72"
-		"zpos"			"2"
-		"wide"			"350"
-		"tall"			"13"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"labelText"		"#Hud_Menu_Taunt_Weapon"
-		"textAlignment"	"center"
-		"dulltext"		"0"
-		"brighttext"	"0"
-	}
-	
-	"CancelLabel"
-	{	
-		"ControlName"	"CExLabel"
-		"fieldName"		"CancelLabel"
-		"font"			"Default"
-		"xpos"			"c-174"
-		"ypos"			"c82"
-		"zpos"			"2"
-		"wide"			"350"
-		"tall"			"13"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"labelText"		"#Hud_Menu_Taunt_Cancel"
-		"textAlignment"	"center"
-		"dulltext"		"0"
-		"brighttext"	"0"
-	}
-
 	"TauntModelPanel1"
 	{
 		"ControlName"	"CItemModelPanel"
@@ -194,7 +168,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel1"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
@@ -272,7 +246,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel2"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
@@ -350,7 +324,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel3"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
@@ -428,7 +402,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel4"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
@@ -506,7 +480,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel5"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
@@ -584,7 +558,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel6"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
@@ -662,7 +636,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel7"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
@@ -740,7 +714,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel8"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"

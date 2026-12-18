@@ -24,21 +24,21 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"ItemBackground"
-		"xpos"			"0"
-		"ypos"			"40"
+		"xpos"			"3"
+		"ypos"			"43"
 		"zpos"			"0"
-		"wide"			"45"
-		"tall"			"45"
+		"wide"			"40"
+		"tall"			"40"
 		"visible"		"1"
 		"enabled"		"1"
 		"scaleImage"	"1"
 		"image"			"replay/thumbnails/hud/glyph_fill_redteam"
 	}
 
-	"DemoClassIcon"
+	"ClassIcon"
 	{
 		"ControlName"	"ImagePanel"
-		"fieldName"		"DemoClassIcon"
+		"fieldName"		"ClassIcon"
 		"xpos"			"3"
 		"ypos"			"43"
 		"zpos"			"1"

@@ -5,7 +5,7 @@
 		"delta_item_x"			"710"
 		"delta_item_start_y"	"414"
 		"delta_item_end_y"		"370"
-		"PositiveColor"			"0 255 0 255"
+		"PositiveColor"			"40 210 100 255"
 		"NegativeColor"			"255 0 0 255"
 		"delta_lifetime"		"1.5"
 		"delta_item_font"		"HudFontMediumSmallBoldShadow"

@@ -38,15 +38,29 @@
 		"draw_corner_height" 	"10"
 	}
 
+	"Divider"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"Divider"
+		"xpos"			"cs-0.5"
+		"ypos"			"c71"
+		"zpos"			"2"
+		"wide"			"254"
+		"tall"			"2"
+		"visible"		"1"
+		"enabled"		"1"
+		"bgcolor_override"		"TanLight"
+	}
+
 	"DestroyIcon"
 	{
 		"ControlName"	"CIconPanel"
 		"fieldName"		"DestroyIcon"
-		"xpos"			"0"
-		"ypos"			"-2"
-		"zpos"			"1"
-		"wide"			"64"
-		"tall"			"64"
+		"xpos"			"c-121"
+		"ypos"			"c35"
+		"zpos"			"6"
+		"wide"			"40"
+		"tall"			"40"
 		"visible"		"1"
 		"enabled"		"1"
 		"scaleImage"	"1"
@@ -95,22 +109,6 @@
 		"brighttext"	"0"
 
 		"pin_to_sibling"	"TitleLabel"
-	}
-
-	"CancelLabel"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"CancelLabel"
-		"font"			"Default"
-		"xpos"			"c-174"
-		"ypos"			"c72"
-		"zpos"			"2"
-		"wide"			"350"
-		"tall"			"13"
-		"labelText"		"#Hud_Menu_Build_Cancel"
-		"textAlignment"	"center"
-		"dulltext"		"0"
-		"brighttext"	"0"
 	}
 
 	"active_item_1"

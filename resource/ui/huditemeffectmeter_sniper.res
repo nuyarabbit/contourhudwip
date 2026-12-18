@@ -84,7 +84,7 @@
 		"tall"			"25"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/hud/glyph_scope"
+		"image"			"replay/thumbnails/hud/glyph_scope_inside"
 		"scaleImage"	"1"
 
 		"pin_to_sibling"	"ItemEffectMeterBG"
@@ -100,7 +100,7 @@
 		"tall"			"25"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/hud/glyph_scope_shadow"
+		"image"			"replay/thumbnails/hud/glyph_scope_inside_shadow"
 		"scaleImage"	"1"
 
 		"pin_to_sibling"	"ItemEffectMeterIcon"
