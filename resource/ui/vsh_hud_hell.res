@@ -145,7 +145,7 @@
 		"fieldName"				"ScoreContainer"
 		"ControlName"			"EditablePanel"
 		"xpos"					"0"
-		"ypos"					"0"
+		"ypos"					"11"
 		"zpos"					"0"
 		"wide"					"f0"
 		"tall"					"f0"
@@ -153,40 +153,36 @@
 		"visible"				"1"
 		"enabled"				"1"
 
-		"BorderImage2"
-		{
-			"ControlName"	"ImagePanel"
-			"fieldName"		"BorderImage2"	
-			"xpos"			"c-100"
-			"ypos"			"42"
-			"zpos"			"3"
-			"wide"			"200"
-			"tall"			"50"
-			"autoResize"	"0"
-			"pinCorner"		"0"
-			"visible"		"1"
-			"enabled"		"1"
-			"tabPosition"	"0"
-			"Image"			"vssaxtonhale_hell/boss_bar_layer3"
-			"scaleImage"	"1"					
-		}
-		
 		"BorderImage1"
 		{
-			"ControlName"	"ImagePanel"
-			"fieldName"		"BorderImage1"	
-			"xpos"			"c-100"
-			"ypos"			"42"
+			"ControlName"	"CTFImagePanel"
+			"fieldName"		"BorderImage1"
+			"xpos"			"c-156"
+			"ypos"			"20"
 			"zpos"			"1"
-			"wide"			"200"
-			"tall"			"50"
+			"wide"			"260"
+			"tall"			"110"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"	"0"
-			"Image"			"vssaxtonhale_hell/boss_bar_layer1"
-			"scaleImage"	"1"					
+			"image"			"replay/thumbnails/hud/boss_health_bg"
+			"scaleImage"	"1"
+		}
+
+		"BossHat"
+		{
+			"ControlName"	"CTFImagePanel"
+			"fieldName"		"BossHat"
+			"xpos"			"c36"
+			"ypos"			"28"
+			"zpos"			"10"
+			"wide"			"100"
+			"tall"			"50"
+			"visible"		"1"
+			"enabled"		"1"
+			"image"			"replay/thumbnails/hud/hell_hale_hat"
 		}
 		
 		"ProgressBarContainer"
@@ -194,21 +190,21 @@
 			"fieldName"				"ProgressBarContainer"
 			"ControlName"			"EditablePanel"
 			"xpos"					"c-100"
-			"ypos"					"42"
+			"ypos"					"50"
 			"zpos"					"1"
 			"wide"					"183"
 			"tall"					"50"
 			"visible"				"1"
 			"enabled"				"1"
 			"proportionalToParent"	"1"
-					
+
 			"RedProgressBarFill"
 			{
 				"ControlName"	"EditablePanel"
 				"fieldName"		"RedProgressBarFill"
 				"xpos"			"-10"
 				"ypos"			"16"
-				"zpos"			"10"
+				"zpos"			"5"
 				"wide"			"218"
 				"tall"			"18"
 				"autoResize"	"1"
@@ -216,10 +212,10 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"tabPosition"	"0"
-				"scaleImage"	"0"	
+				"scaleImage"	"0"
 				"Image"			"vssaxtonhale_hell/boss_bar_layer2"
 			}
-			
+
 			"BlueProgressBarFill"
 			{
 				"ControlName"	"EditablePanel"
@@ -234,17 +230,17 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"tabPosition"	"0"
-				"scaleImage"	"0"	
+				"scaleImage"	"0"
 				"Image"			"vssaxtonhale_hell/boss_bar"
 			}
 		}
-		
+
 		"BlueScoreValueContainer"
 		{
 			"ControlName"		"EditablePanel"
 			"fieldName"			"BlueScoreValueContainer"
 			"xpos"				"c-100"
-			"ypos"				"57"
+			"ypos"				"64"
 			"zpos"				"20"
 			"wide"				"200"
 			"tall"				"100"
@@ -261,35 +257,36 @@
 				"ypos"			"0"
 				"zpos"			"28"
 				"wide"			"200"
-				"tall"			"20"
+				"tall"			"21"
 				"visible"		"1"
 				"enabled"		"1"
-				"textAlignment"	"center"	
+				"textAlignment"	"center"
 				"labelText"		"%score%"
 				"font"			"HudFontMediumSmallBold"
-				"fgcolor"		"TanLight"		
+				"fgcolor"		"TanLight"
 				"proportionalToParent"	"1"
-			}	
-		
+			}
+
 			"ScoreShadow"
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"		"ScoreShadow"
-				"xpos"			"c-99"
-				"ypos"			"1"
+				"xpos"			"-1"
+				"ypos"			"-1"
 				"zpos"			"27"
 				"wide"			"200"
-				"tall"			"20"
+				"tall"			"21"
 				"visible"		"1"
 				"enabled"		"1"
-				"textAlignment"	"center"	
+				"textAlignment"	"center"
 				"labelText"		"%score%"
 				"font"			"HudFontMediumSmallBold"
-				"fgcolor"		"Black"		
+				"fgcolor"		"Black"
 				"proportionalToParent"	"1"
+
+				"pin_to_sibling"	"Score"
 			}
 		}
-	}
 	
 	"CountdownContainer"
 	{

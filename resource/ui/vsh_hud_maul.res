@@ -1,5 +1,5 @@
 "resource/ui/vsh_hud_maul.res"
-{	
+{
 	"ObjectiveStatusRobotDestruction"
 	{
 		"ControlName"		"EditablePanel"
@@ -18,7 +18,7 @@
 		"robot_y_offset"		"47"
 		"robot_x_step"			"23"
 		"robot_y_step"			"0"
-		
+
 
 		"color_blue"			"84 111 127 255"
 		"color_red"				"171 59 59 255"
@@ -54,92 +54,102 @@
 		"wide"			"60"
 		"tall"			"30"
 		"visible"		"1"
-	
+
 		"background"
 		{
 			"ControlName"	"CTFImagePanel"
 			"fieldName"		"background"
-			"xpos"			"5"
-			"ypos"			"7"
+			"xpos"			"-26"
+			"ypos"			"-40"
 			"zpos"			"0"
-			"wide"			"50"
-			"tall"			"23"
+			"wide"			"110"
+			"tall"			"110"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"image"			"../hud/color_panel_blu"
-				
-			"src_corner_height"		"23"
-			"src_corner_width"		"23"
-					
-			"draw_corner_width"		"5"
-			"draw_corner_height" 	"5"	
-		}	
+			"image"			"replay/thumbnails/hud/vsh_team_panel_blue"
+		}
 		"playerimage"
 		{
-			"ControlName"	"ImagePanel"		
+			"ControlName"	"ImagePanel"
 			"fieldName"		"playerimage"
-			"xpos"			"12"
-			"ypos"			"11"
+			"xpos"			"4"
+			"ypos"			"6"
 			"zpos"			"3"
-			"wide"			"8"
-			"tall"			"15"
+			"wide"			"18"
+			"tall"			"18"
 			"visible"		"1"
 			"enabled"		"1"
-			"image"			"capture_icon_white"
+			"image"			"replay/thumbnails/hud/glyph_players"
 			"scaleImage"	"1"
 		}
+		"playerimageShadow"
+		{
+			"ControlName"	"ImagePanel"
+			"fieldName"		"playerimageShadow"
+			"xpos"			"-1"
+			"ypos"			"-1"
+			"zpos"			"3"
+			"wide"			"18"
+			"tall"			"18"
+			"visible"		"1"
+			"enabled"		"1"
+			"image"			"replay/thumbnails/hud/glyph_players_shadow"
+			"scaleImage"	"1"
+
+			"pin_to_sibling"	"playerimage"
+		}
 	}
-	
+
 	"damagecounter"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"damagecounter"
-		"xpos"			"c-36"
+		"xpos"			"c-33"
 		"ypos"			"r112"
 		"zpos"			"-10"
 		"wide"			"80"
 		"tall"			"30"
 		"visible"		"1"
-	
+
 		"background"
 		{
-			"ControlName"	"EditablePanel"
+			"ControlName"	"CTFImagePanel"
 			"fieldName"		"background"
-			"xpos"			"5"
-			"ypos"			"7"
-			"zpos"			"-100"
-			"wide"			"62"
-			"tall"			"23"
+			"xpos"			"-23"
+			"ypos"			"-36"
+			"zpos"			"0"
+			"wide"			"110"
+			"tall"			"110"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"border"		"TFFatLineBorder"
+			"image"			"replay/thumbnails/hud/vsh_hale_damage_panel"
 		}
 		"dmg_icon"
 		{
-			"ControlName"	"ImagePanel"		
+			"ControlName"	"ImagePanel"
 			"fieldName"		"playerimage"
-			"xpos"			"9"
+			"xpos"			"8"
 			"ypos"			"11"
 			"zpos"			"3"
-			"wide"			"15"
-			"tall"			"15"
+			"wide"			"16"
+			"tall"			"16"
 			"visible"		"1"
 			"enabled"		"1"
 			"image"			"vssaxtonhale/dmg_icon"
 			"scaleImage"	"1"
 		}
 	}
-	
+
 	"ScoreContainer"
 	{
 		"fieldName"				"ScoreContainer"
 		"ControlName"			"EditablePanel"
 		"xpos"					"0"
-		"ypos"					"10"
+		"ypos"					"11"
 		"zpos"					"0"
 		"wide"					"f0"
 		"tall"					"f0"
@@ -149,35 +159,49 @@
 
 		"BorderImage1"
 		{
-			"ControlName"	"ImagePanel"
+			"ControlName"	"CTFImagePanel"
 			"fieldName"		"BorderImage1"
-			"xpos"			"c-100"
-			"ypos"			"42"
+			"xpos"			"c-156"
+			"ypos"			"20"
 			"zpos"			"1"
-			"wide"			"110"
+			"wide"			"260"
 			"tall"			"110"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"	"0"
-			"image"			"replay/thumbnails/hud/boss_health"
+			"image"			"replay/thumbnails/hud/boss_health_bg"
 			"scaleImage"	"1"
 		}
-		
+
+		"BossHat"
+		{
+			"ControlName"	"CTFImagePanel"
+			"fieldName"		"BossHat"
+			"xpos"			"c63"
+			"ypos"			"37"
+			"zpos"			"10"
+			"wide"			"60"
+			"tall"			"35"
+			"visible"		"1"
+			"enabled"		"1"
+			"image"			"replay/thumbnails/hud/maul_hale_hat"
+		}
+
 		"ProgressBarContainer"
 		{
 			"fieldName"				"ProgressBarContainer"
 			"ControlName"			"EditablePanel"
 			"xpos"					"c-100"
-			"ypos"					"42"
+			"ypos"					"50"
 			"zpos"					"1"
 			"wide"					"183"
 			"tall"					"50"
 			"visible"				"1"
 			"enabled"				"1"
 			"proportionalToParent"	"1"
-					
+
 			"BlueProgressBarFill"
 			{
 				"ControlName"	"EditablePanel"
@@ -192,64 +216,17 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"tabPosition"	"0"
-				"scaleImage"	"0"	
+				"scaleImage"	"0"
 				"Image"			"vssaxtonhale/boss_bar"
 			}
 		}
-		
+
 		"BlueScoreValueContainer"
 		{
 			"ControlName"		"EditablePanel"
 			"fieldName"			"BlueScoreValueContainer"
 			"xpos"				"c-100"
-			"ypos"				"57"
-			"zpos"				"20"
-			"wide"				"200"
-			"tall"				"100"
-			"visible"			"1"
-			"enabled"			"1"
-
-			"Score"
-			{
-				"ControlName"	"CExLabel"
-				"fieldName"		"Score"
-				"xpos"			"c-100"
-				"ypos"			"0"
-				"zpos"			"28"
-				"wide"			"200"
-				"tall"			"20"
-				"visible"		"1"
-				"enabled"		"1"
-				"textAlignment"	"center"	
-				"labelText"		"%score%"
-				"font"			"HudFontMediumSmallBold"
-				"fgcolor"		"TanLight"		
-			}	
-		
-			"ScoreShadow"
-			{
-				"ControlName"	"CExLabel"
-				"fieldName"		"ScoreShadow"
-				"xpos"			"c-99"
-				"ypos"			"1"
-				"zpos"			"27"
-				"wide"			"200"
-				"tall"			"20"
-				"visible"		"1"
-				"enabled"		"1"
-				"textAlignment"	"center"	
-				"labelText"		"%score%"
-				"font"			"HudFontMediumSmallBold"
-				"fgcolor"		"TanDarker"
-			}
-		}
-		
-		"RedScoreValueContainer"
-		{
-			"ControlName"		"EditablePanel"
-			"fieldName"			"RedScoreValueContainer"
-			"xpos"				"c-97"
-			"ypos"				"r71"
+			"ypos"				"64"
 			"zpos"				"20"
 			"wide"				"200"
 			"tall"				"100"
@@ -266,32 +243,87 @@
 				"ypos"			"0"
 				"zpos"			"28"
 				"wide"			"200"
-				"tall"			"20"
+				"tall"			"21"
 				"visible"		"1"
 				"enabled"		"1"
-				"textAlignment"	"center"	
+				"textAlignment"	"center"
 				"labelText"		"%score%"
-				"font"			"CenterPrintText"
-				"fgcolor"		"TanLight"		
+				"font"			"HudFontMediumSmallBold"
+				"fgcolor"		"TanLight"
 				"proportionalToParent"	"1"
-			}	
-		
+			}
+
 			"ScoreShadow"
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"		"ScoreShadow"
-				"xpos"			"c-99"
-				"ypos"			"1"
+				"xpos"			"-1"
+				"ypos"			"-1"
 				"zpos"			"27"
 				"wide"			"200"
-				"tall"			"20"
+				"tall"			"21"
 				"visible"		"1"
 				"enabled"		"1"
-				"textAlignment"	"center"	
+				"textAlignment"	"center"
 				"labelText"		"%score%"
-				"font"			"CenterPrintText"
-				"fgcolor"		"Black"		
+				"font"			"HudFontMediumSmallBold"
+				"fgcolor"		"Black"
 				"proportionalToParent"	"1"
+
+				"pin_to_sibling"	"Score"
+			}
+		}
+
+		"RedScoreValueContainer"
+		{
+			"ControlName"		"EditablePanel"
+			"fieldName"			"RedScoreValueContainer"
+			"xpos"				"c-97"
+			"ypos"				"r87"
+			"zpos"				"20"
+			"wide"				"200"
+			"tall"				"100"
+			"visible"			"1"
+			"enabled"			"1"
+			"bgcolor_override"		"0 0 0 0"
+			"proportionalToParent"	"1"
+
+			"Score"
+			{
+				"ControlName"	"CExLabel"
+				"fieldName"		"Score"
+				"xpos"			"c-97"
+				"ypos"			"1"
+				"zpos"			"28"
+				"wide"			"200"
+				"tall"			"21"
+				"visible"		"1"
+				"enabled"		"1"
+				"textAlignment"	"center"
+				"labelText"		"%score%"
+				"font"			"HudFontMediumSmallBold"
+				"fgcolor"		"TanLight"
+				"proportionalToParent"	"1"
+			}
+
+			"ScoreShadow"
+			{
+				"ControlName"	"CExLabel"
+				"fieldName"		"ScoreShadow"
+				"xpos"			"-1"
+				"ypos"			"-1"
+				"zpos"			"27"
+				"wide"			"200"
+				"tall"			"21z"
+				"visible"		"1"
+				"enabled"		"1"
+				"textAlignment"	"center"
+				"labelText"		"%score%"
+				"font"			"HudFontMediumSmallBold"
+				"fgcolor"		"TanDarker"
+				"proportionalToParent"	"1"
+
+				"pin_to_sibling"		"Score"
 			}
 		}
 	}
