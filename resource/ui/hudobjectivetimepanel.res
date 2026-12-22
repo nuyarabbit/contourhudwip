@@ -6,6 +6,7 @@
 		"fieldName"		"TimePanelBG"
 		"xpos"			"16"
 		"ypos"			"10"
+		"xpos_minmode"	"30"
 		"ypos_minmode"	"-6"
 		"zpos"			"2"
 		"wide"			"78"
