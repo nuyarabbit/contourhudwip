@@ -81,7 +81,7 @@
 		"pinCorner"		"0"
 		"visible"		"0"
 		"enabled"		"1"
-		"labelText"		"3"
+		"labelText"		"2"
 		"textAlignment"	"Center"
 		"dulltext"		"1"
 		"brighttext"	"0"

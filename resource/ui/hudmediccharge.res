@@ -33,22 +33,6 @@
 
 		"pin_to_sibling"	"Background"
 	}
-	"BackgroundIconFill"
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"BackgroundIconFill"
-		"xpos"			"-1"
-		"ypos"			"-1"
-		"zpos"			"9"
-		"wide"			"20"
-		"tall"			"20"
-		"visible"		"1"
-		"enabled"		"1"
-		"image"			"replay/thumbnails/hud/glyph_fill"
-		"scaleImage"	"1"
-
-		"pin_to_sibling"	"BackgroundIcon"
-	}
 
 	"BackgroundHigh"
 	{

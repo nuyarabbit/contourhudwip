@@ -78,9 +78,9 @@
 	{	
 		"ControlName"	"Label"
 		"fieldName"		"WeaponNameLabel"
-		"font"			"HUDFontSmallest"
+		"font"			"HudFontSmallestShadow"
 		"xpos"			"52"
-		"ypos"			"46"
+		"ypos"			"47"
 		"zpos"			"1"
 		"wide"			"110"
 		"tall"			"24"
@@ -100,7 +100,7 @@
 		"fieldName"		"SpectatorGUIHealth"
 		"xpos"			"10"
 		"ypos"			"30"
-		"wide"			"32"
+		"wide"			"42"
 		"tall"			"32"
 		"visible"		"1"
 		"enabled"		"1"	
@@ -109,5 +109,37 @@
 		"TFFont"		"HudFontSmall"
 		"HealthDeathWarningColor"	"HUDDeathWarning"
 		"TextColor"		"HudOffWhite"
-	}	
+	}
+
+	"SpyIcon"
+	{
+		"ControlName"	"CTFImagePanel"
+		"fieldName"		"SpyIcon"
+		"xpos"			"176"
+		"ypos"			"26"
+		"zpos"			"10"
+		"wide"			"40"
+		"tall"			"40"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/hud/glyph_disguise"
+		"scaleImage"	"1"
+	}
+	"SpyIconShadow"
+	{
+		"ControlName"	"CTFImagePanel"
+		"fieldName"		"SpyIconShadow"
+		"xpos"			"-1"
+		"ypos"			"-1"
+		"zpos"			"6"
+		"wide"			"40"
+		"tall"			"40"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/hud/glyph_disguise_shadow"
+		"scaleImage"	"1"
+
+		"pin_to_sibling"	"SpyIcon"
+	}
+
 }

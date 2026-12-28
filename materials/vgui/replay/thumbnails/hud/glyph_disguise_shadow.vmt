@@ -1,6 +1,7 @@
 "UnlitGeneric"
 {
-	"$basetexture"	"vgui/replay/thumbnails/hud/boss_health"
+	"$basetexture"	"vgui/replay/thumbnails/hud/glyph_disguise"
+	"$color"		"{50 47 46}"
 	"$translucent" "1"
 	"$ignorez" "1"
 	"$vertexcolor" "1"

@@ -11,6 +11,8 @@
 		"wide"	 		"280"
 		"tall"	 		"120"
 		"PaintBackgroundType"	"2"
+		"usetitlesafe"			"1"
+		"bgcolor_override"		"TanDarkerTransparent"
 	}
 
 	ChatInputLine
@@ -19,9 +21,9 @@
 		"fieldName" 		ChatInputLine
 		"visible" 		"1"
 		"enabled" 		"1"
-		"xpos"			"10"
+		"xpos"			"5"
 		"ypos"			"395"
-		"wide"	 		"260"
+		"wide"	 		"270"
 		"tall"	 		"2"
 		"PaintBackgroundType"	"0"
 	}

@@ -23,7 +23,7 @@
 		"ypos"			"c35"
 		"zpos"			"1"
 		"wide"			"249"
-		"tall"			"40"
+		"tall"			"30"
 		"visible"		"1"
 		"enabled"		"1"
 		"image"			"replay/thumbnails/hud/color_panel_solid_red"
@@ -36,6 +36,20 @@
 
 		"draw_corner_width"		"10"				// screen size of the corners ( and sides ), proportional
 		"draw_corner_height" 	"10"
+	}
+
+	"Divider"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"Divider"
+		"xpos"			"cs-0.5"
+		"ypos"			"c61"
+		"zpos"			"2"
+		"wide"			"246"
+		"tall"			"2"
+		"visible"		"1"
+		"enabled"		"1"
+		"bgcolor_override"		"TanLight"
 	}
 
 	"BuildIcon"	
@@ -76,9 +90,9 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"TitleLabel"
-		"font"			"HudFontMediumBigBold"
+		"font"			"HudFontMediumBold"
 		"xpos"			"cs-0.5"			// align me to the left edge of the first selection
-		"ypos"			"c35"
+		"ypos"			"c30"
 		"zpos"			"4"
 		"wide"			"360"
 		"tall"			"38"
@@ -96,10 +110,10 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"TitleLabelDropshadow"
-		"font"			"HudFontMediumBigBold"
+		"font"			"HudFontMediumBold"
 		"fgcolor"		"TanDarker"
-		"xpos"			"-3"			// align me to the left edge of the first selection
-		"ypos"			"-3"
+		"xpos"			"-2"			// align me to the left edge of the first selection
+		"ypos"			"-2"
 		"zpos"			"3"
 		"wide"			"360"
 		"tall"			"38"
@@ -113,22 +127,6 @@
 		"brighttext"	"0"
 
 		"pin_to_sibling"	"TitleLabel"
-	}
-	
-	"CancelLabel"
-	{	
-		"ControlName"	"CExLabel"
-		"fieldName"		"CancelLabel"
-		"font"			"Default"
-		"xpos"			"c-174"
-		"ypos"			"c72"
-		"zpos"			"2"
-		"wide"			"350"
-		"tall"			"13"
-		"labelText"		"#Hud_Menu_Build_Cancel"
-		"textAlignment"	"center"
-		"dulltext"		"0"
-		"brighttext"	"0"
 	}
 	
 	"available_target_1"

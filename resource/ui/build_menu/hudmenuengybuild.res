@@ -23,7 +23,7 @@
 		"ypos"			"c35"
 		"zpos"			"1"
 		"wide"			"256"
-		"tall"			"40"
+		"tall"			"30"
 		"visible"		"1"
 		"enabled"		"1"
 		"image"			"replay/thumbnails/hud/color_panel_solid_red"
@@ -43,7 +43,7 @@
 		"ControlName"	"EditablePanel"
 		"fieldName"		"Divider"
 		"xpos"			"cs-0.5"
-		"ypos"			"c71"
+		"ypos"			"c61"
 		"zpos"			"2"
 		"wide"			"254"
 		"tall"			"2"
@@ -90,9 +90,9 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"TitleLabel"
-		"font"			"HudFontMediumBigBold"
+		"font"			"HudFontMediumBold"
 		"xpos"			"cs-0.5"			// align me to the left edge of the first selection
-		"ypos"			"c35"
+		"ypos"			"c30"
 		"zpos"			"4"
 		"wide"			"360"
 		"tall"			"38"
@@ -110,7 +110,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"TitleLabelDropshadow"
-		"font"			"HudFontMediumBigBold"
+		"font"			"HudFontMediumBold"
 		"fgcolor"		"TanDarker"
 		"xpos"			"-2"			// align me to the left edge of the first selection
 		"ypos"			"-2"

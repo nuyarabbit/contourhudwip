@@ -4,7 +4,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"ItemNameLabel"
-		"font"			"Default"
+		"font"			"DefaultShadow"
 		"xpos"			"4"
 		"ypos"			"1"
 		"zpos"			"1"
@@ -16,6 +16,7 @@
 		"enabled"		"1"
 		"labelText"		"#TF_Object_Sentry"
 		"textAlignment"	"center"
+		"fgcolor_override"	"TanDark"
 		"dulltext"		"0"
 		"brighttext"	"0"
 	}
@@ -32,7 +33,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"scaleImage"	"1"
-		"border"			"TFFatLineBorderPureBG"
+		"border"			"TFTanDarkerTanDarkBG"
 	}
 
 	"BuildingIcon"
@@ -44,11 +45,31 @@
 		"zpos"			"0"
 		"wide"			"50"
 		"tall"			"50"
-		"visible"		"1"
+		"visible"		"0"
 		"enabled"		"1"
 		"scaleImage"	"1"
-		"icon"			"hud_menu_sentry_build"
+		"icon"			"hud_menu_tele_exit_build"
 		"iconColor"		"255 255 255 255"
+	}
+
+	"NotBuiltLabel"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"NotBuiltLabel"
+		"font"			"DefaultShadow"
+		"xpos"			"-6"
+		"ypos"			"36"
+		"zpos"			"2"
+		"wide"			"80"
+		"tall"			"18"
+		"autoResize"	"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"#TF_NotBuilt"
+		"textAlignment"	"Center"
+		"dulltext"		"0"
+		"brighttext"	"0"
 	}
 
 	"ModeLabel"
@@ -74,7 +95,7 @@
 	{
 		"ControlName"	"CIconPanel"
 		"fieldName"		"NumberBg"
-		"xpos"			"-24"
+		"xpos"			"-23"
 		"ypos"			"-61"
 		"zpos"			"0"
 		"wide"			"15"
@@ -83,7 +104,7 @@
 		"enabled"		"1"
 		"scaleImage"	"1"
 		"icon"			"ico_key_blank"
-		"iconColor"		"255 255 255 255"
+		"iconColor"		"255 255 255 155"
 
 		"pin_to_sibling"	"ItemBackground"
 
@@ -93,7 +114,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"
