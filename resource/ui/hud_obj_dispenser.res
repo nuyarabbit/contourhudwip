@@ -276,6 +276,8 @@
 				"textAlignment"	"Left"
 				"dulltext"		"0"
 				"brighttext"	"0"
+				"bgcolor_override" "TanDarkerTransparent"
+				"fgcolor_override" "Tanlight"
 			}
 		}
 	
@@ -321,6 +323,8 @@
 				"textAlignment"	"Left"
 				"dulltext"		"0"
 				"brighttext"	"0"
+				"bgcolor_override" "TanDarkerTransparent"
+				"fgcolor_override" "Tanlight"
 			}	
 			
 			"UpgradeIcon"
@@ -355,6 +359,8 @@
 				"textAlignment"	"Left"
 				"dulltext"		"0"
 				"brighttext"	"0"
+				"bgcolor_override" "TanDarkerTransparent"
+				"fgcolor_override" "Tanlight"
 			}
 		}
 	}
