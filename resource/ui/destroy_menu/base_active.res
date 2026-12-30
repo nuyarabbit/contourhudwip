@@ -72,7 +72,7 @@
 	{
 		"ControlName"	"CIconPanel"
 		"fieldName"		"NumberBg"
-		"xpos"			"41"
+		"xpos"			"39"
 		"ypos"			"99"
 		"zpos"			"0"
 		"wide"			"18"
