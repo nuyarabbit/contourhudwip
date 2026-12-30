@@ -4,7 +4,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"ItemNameLabel"
-		"font"			"Default"
+		"font"			"DefaultShadow"
 		"xpos"			"4"
 		"ypos"			"1"
 		"zpos"			"1"
@@ -115,7 +115,7 @@
 	{
 		"ControlName"	"CIconPanel"
 		"fieldName"		"NumberBg"
-		"xpos"			"-24"
+		"xpos"			"-23"
 		"ypos"			"-61"
 		"zpos"			"0"
 		"wide"			"15"
@@ -134,7 +134,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"NumberLabel"
-		"font"			"DefaultBold"
+		"font"			"Default"
 		"fgcolor"		"TanDarker"
 		"xpos"			"0"
 		"ypos"			"0"

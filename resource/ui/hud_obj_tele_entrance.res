@@ -26,7 +26,7 @@
 		"ControlName"	"CIconPanel"
 		"fieldName"		"Icon"
 		"xpos"			"24"
-		"ypos"			"1"
+		"ypos"			"0"
 		"wide"			"28"
 		"tall"			"28"
 		"visible"		"1"
